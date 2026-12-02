@@ -1,13 +1,23 @@
 {
-  "market_risk": 0,
-  "market_reason": "",
-  "market_evidence": [],
-  "market_headlines": [],
+  "market_risk": 1,
+  "market_reason": "The Fed hiked rates for the first time since 2023 and the 10-year yield is above 5%. Oil is rising on renewed Hormuz shipping attacks, and there are recession worries and a regional bank failure. These are mostly known or priced in, and none of them is a crisis-grade shock.",
+  "market_evidence": [
+    13,
+    26,
+    38,
+    40,
+    86
+  ],
+  "market_headlines": [
+    "Federal Reserve raises interest rates for the 1st time since 2023 - ABC News - Breaking News, Latest News and Videos",
+    "10-year Treasury yield holds above 5% as traders look ahead to jobs data - CNBC",
+    "Oil prices rise about 1% on shipping attacks in Strait of Hormuz - Reuters"
+  ],
   "vetoes": [],
-  "summary": "Stocks rebounded strongly (best week since April 2025) with AI/tech leading. Known macro themes are already priced: a near-certain Dec 9 Fed hike, higher yields, new proposed Section 301 tariffs, and a regional bank failure (United Fidelity) already absorbed by First Citizens. Oil is mixed amid Iran-related supply risks and OPEC+ news, with no new crisis-grade shock.",
+  "summary": "The main items are the Fed's rate hike, 10-year yields above 5%, and oil climbing on Strait of Hormuz shipping attacks. A US regional bank failure (United Fidelity) and new Section 301 tariff proposals add pressure, but nothing here justifies a veto or a higher risk level.",
   "dropped": [],
-  "date": "2026-11-30",
-  "generated_utc": "2026-12-01T03:48:23Z",
-  "n_headlines": 192,
+  "date": "2026-12-02",
+  "generated_utc": "2026-12-02T11:45:23Z",
+  "n_headlines": 195,
   "model": "claude-sonnet-5"
 }
