@@ -1,12 +1,12 @@
 # Track Record (sim)
 
-_Updated 2026-12-02T11:46:14Z · source: Alpaca account history_
+_Updated 2026-12-03T15:53:15Z · source: Alpaca account history_
 
 ## Equity
 
 | Since | Start | Now | Total | CAGR | Sharpe | Max DD |
 |---|---:|---:|---:|---:|---:|---:|
-| 2026-09-22 | $1,000.00 | $915.12 | -8.49% | -37.5% | -2.89 | -14.0% |
+| 2026-09-22 | $1,000.00 | $916.89 | -8.31% | -35.6% | -2.80 | -14.0% |
 
 ### Monthly returns
 
@@ -15,15 +15,14 @@ _Updated 2026-12-02T11:46:14Z · source: Alpaca account history_
 | 2026-09 | -0.50% | $994.97 |
 | 2026-10 | -4.12% | $954.00 |
 | 2026-11 | -4.08% | $915.12 |
+| 2026-12 | +0.19% | $916.89 |
 
 ## Closed trades (FIFO round-trips from broker fills)
 
-**44 trades · win rate 27% · total -69.24 · expectancy -1.57/trade · avg win +0.52 · avg loss -2.36 · profit factor 0.08**
+**46 trades · win rate 26% · total -83.35 · expectancy -1.81/trade · avg win +0.52 · avg loss -2.64 · profit factor 0.07**
 
 | Symbol | Qty | Entry | Exit | P&L | % | Opened | Closed |
 |---|---:|---:|---:|---:|---:|---|---|
-| EEM | 0.986191 | 67.25 | 64.32 | -2.89 | -4.36% | 2026-09-24 | 2026-10-14 |
-| XLV | 0.307906 | 169.77 | 173.35 | +1.10 | +2.11% | 2026-09-24 | 2026-10-14 |
 | DBC | 1.23972 | 33.24 | 33.35 | +0.14 | +0.34% | 2026-09-24 | 2026-10-14 |
 | XLE | 0.597467 | 63.00 | 67.55 | +2.72 | +7.23% | 2026-09-24 | 2026-10-14 |
 | XBI | 0.20264 | 154.44 | 147.31 | -1.45 | -4.62% | 2026-09-24 | 2026-10-14 |
@@ -62,11 +61,13 @@ _Updated 2026-12-02T11:46:14Z · source: Alpaca account history_
 | BIL | 0.126536 | 91.57 | 91.42 | -0.02 | -0.15% | 2026-10-14 | 2026-11-06 |
 | BIL | 2.53977 | 91.57 | 91.44 | -0.31 | -0.13% | 2026-10-14 | 2026-11-10 |
 | BIL | 0.148563 | 91.57 | 91.45 | -0.02 | -0.12% | 2026-10-14 | 2026-11-11 |
+| SSO | 3.50866 | 66.27 | 63.29 | -10.47 | -4.50% | 2026-11-10 | 2026-12-03 |
+| DBC | 1.11276 | 33.24 | 29.97 | -3.64 | -9.85% | 2026-09-24 | 2026-12-03 |
 
 
 ## Execution quality
 
-76 fills, $3,980 traded · **average cost +5.0 bps** vs the decision price (the backtest assumes 5 bps) · worst +5.0 bps (QLD 2026-10-30).
+81 fills, $4,491 traded · **average cost +5.0 bps** vs the decision price (the backtest assumes 5 bps) · worst +5.0 bps (QLD 2026-10-30).
 
 ## Tax: possible wash sales
 

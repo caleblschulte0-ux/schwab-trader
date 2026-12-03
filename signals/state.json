@@ -1,16 +1,20 @@
 {
-  "bought_today": [],
+  "bought_today": [
+    "BIL",
+    "UUP",
+    "XLP"
+  ],
   "hwm": 1029.15,
-  "last_decision_date": "2026-11-13",
+  "last_decision_date": "2026-12-03",
   "last_mode": "SIM",
-  "last_run_utc": "2026-12-02T11:45:36Z",
-  "last_seen_date": "2026-12-02",
-  "last_trade_date": "2026-11-13",
+  "last_run_utc": "2026-12-03T15:52:38Z",
+  "last_seen_date": "2026-12-03",
+  "last_trade_date": "2026-12-03",
   "strategy": {
-    "mom_days_since_rebalance": 1,
+    "mom_days_since_rebalance": 2,
     "mom_holdings": [
-      "DBC",
       "USO",
+      "UUP",
       "XBI",
       "XLB",
       "XLE",
@@ -21,10 +25,9 @@
     "mr_positions": {},
     "tranches": [
       {
-        "days_since_rebalance": 1,
+        "days_since_rebalance": 2,
         "holdings": [
           "USO",
-          "DBC",
           "XLE",
           "XLV",
           "XBI",
@@ -35,10 +38,9 @@
         "next_offset": 0
       },
       {
-        "days_since_rebalance": 3,
+        "days_since_rebalance": 4,
         "holdings": [
           "USO",
-          "DBC",
           "XLE",
           "XLV",
           "XBI",
@@ -49,10 +51,9 @@
         "next_offset": 0
       },
       {
-        "days_since_rebalance": 5,
+        "days_since_rebalance": 6,
         "holdings": [
           "USO",
-          "DBC",
           "XLE",
           "XLV",
           "XBI",
@@ -63,10 +64,9 @@
         "next_offset": 0
       },
       {
-        "days_since_rebalance": 7,
+        "days_since_rebalance": 8,
         "holdings": [
           "USO",
-          "DBC",
           "XLE",
           "XLV",
           "XBI",
@@ -76,13 +76,16 @@
         "next_offset": 0
       },
       {
-        "days_since_rebalance": 9,
+        "days_since_rebalance": 0,
         "holdings": [
           "USO",
-          "DBC",
           "XLE",
           "XLV",
-          "XBI"
+          "XBI",
+          "XLP",
+          "UUP",
+          "XLB",
+          "XLF"
         ],
         "next_offset": 0
       }
