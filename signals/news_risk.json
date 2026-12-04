@@ -1,25 +1,13 @@
 {
-  "market_risk": 1,
-  "market_reason": "A regional bank (United Fidelity) failure, a hawkish Fed expected to hike, a multi-month-high dollar, Hormuz/Gulf shipping fighting and a rough November for stocks add up to elevated but not crisis-grade risk, and the headlines show no systemic contagion.",
-  "market_evidence": [
-    77,
-    80,
-    14,
-    16,
-    28,
-    33,
-    114
-  ],
-  "market_headlines": [
-    "Shaky Apartment Loans Fuel Biggest US Bank Blowup in Two Years - Bloomberg.com",
-    "United Fidelity Bank Shut Down as Apartment Loan Bad Debt Explodes 100-Fold, Triggering Liquidity Alarm - BigGo Finance",
-    "Jobs report to provide snapshot of hiring as Fed weighs interest rate hike - ABC News - Breaking News, Latest News and Videos"
-  ],
+  "market_risk": 0,
+  "market_reason": "",
+  "market_evidence": [],
+  "market_headlines": [],
   "vetoes": [],
-  "summary": "The main items are a Fed rate hike this week, the United Fidelity Bank failure from apartment-loan losses, and Middle East tensions around Hormuz. Oil is easing on rising US inventories, and none of this looks large or new enough to justify vetoes.",
+  "summary": "Markets are jittery on AI revenue worries and ahead of the jobs report, but there is no fresh crisis-grade shock. Oil is falling despite Gulf attacks, and the United Fidelity bank failure (7th of 2026) looks idiosyncratic and already known, so no vetoes.",
   "dropped": [],
-  "date": "2026-12-03",
-  "generated_utc": "2026-12-03T15:52:26Z",
-  "n_headlines": 185,
+  "date": "2026-12-04",
+  "generated_utc": "2026-12-04T09:00:18Z",
+  "n_headlines": 173,
   "model": "claude-sonnet-5"
 }

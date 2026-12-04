@@ -7,8 +7,8 @@
   "hwm": 1029.15,
   "last_decision_date": "2026-12-03",
   "last_mode": "SIM",
-  "last_run_utc": "2026-12-03T15:52:38Z",
-  "last_seen_date": "2026-12-03",
+  "last_run_utc": "2026-12-04T09:00:27Z",
+  "last_seen_date": "2026-12-04",
   "last_trade_date": "2026-12-03",
   "strategy": {
     "mom_days_since_rebalance": 2,
