@@ -8,8 +8,8 @@ Parameters chosen on **2008-01-01 → 2016-12-31** only (best Sharpe among 48 co
 
 | Parameter set | In-sample CAGR | In-sample Sharpe | **Out-of-sample CAGR** | **Out-of-sample Sharpe** | OOS Max DD | OOS SPY CAGR |
 |---|---:|---:|---:|---:|---:|---:|
-| Best in-sample: top 4, lookbacks [126, 252], rebalance 5d | +7.7% | 0.65 | +12.1% | 0.81 | -19.6% | +14.4% |
-| Shipped defaults: top 8, lookbacks [63, 126, 252], rebalance 10d | +6.2% | 0.57 | +11.7% | 0.86 | -18.0% | +14.4% |
+| Best in-sample: top 4, lookbacks [126, 252], rebalance 5d | +7.7% | 0.65 | +12.1% | 0.81 | -19.6% | +14.3% |
+| Shipped defaults: top 8, lookbacks [63, 126, 252], rebalance 10d | +6.2% | 0.57 | +11.6% | 0.86 | -18.0% | +14.3% |
 
 If the out-of-sample Sharpe collapsed relative to in-sample, the edge was fitted. A modest decay is normal; a similar number means the rules generalise.
 
@@ -18,11 +18,11 @@ If the out-of-sample Sharpe collapsed relative to in-sample, the edge was fitted
 | top_n \ lookbacks | [63, 126, 252] | [21, 63, 126, 252] | [126, 252] | [63, 126] | [252] |
 |---|---:|---:|---:|---:|---:|
 | **3** | 0.74 | 0.70 | 0.71 | 0.53 | 0.69 |
-| **4** | 0.73 | 0.69 | 0.73 | 0.56 | 0.69 |
+| **4** | 0.74 | 0.69 | 0.73 | 0.56 | 0.69 |
 | **5** | 0.72 | 0.73 | 0.73 | 0.54 | 0.69 |
 | **6** | 0.73 | 0.74 | 0.72 | 0.56 | 0.67 |
 | **7** | 0.74 | 0.73 | 0.70 | 0.59 | 0.65 |
-| **8** | **0.74** | 0.73 | 0.72 | 0.61 | 0.65 |
+| **8** | **0.74** | 0.73 | 0.72 | 0.60 | 0.65 |
 
 A robust strategy shows a plateau, not a single spike. The shipped cell is bold.
 
@@ -33,7 +33,7 @@ Same rules, weekly cycle started on five different days:
 | Start | CAGR | Sharpe | Max DD |
 |---|---:|---:|---:|
 | 2008-01-02 | +9.1% | 0.74 | -17.8% |
-| 2008-01-03 | +9.0% | 0.73 | -18.0% |
+| 2008-01-03 | +8.9% | 0.73 | -18.0% |
 | 2008-01-04 | +9.2% | 0.75 | -17.8% |
 | 2008-01-07 | +9.1% | 0.74 | -18.0% |
 | 2008-01-08 | +9.2% | 0.74 | -17.8% |
@@ -66,22 +66,22 @@ Everything below is implemented in `strategy.py`; the shipped default is the row
 
 | Variant | 2008→ CAGR / Sharpe / MaxDD | 2015→ CAGR / Sharpe / MaxDD | OOS 2017→ CAGR / Sharpe / MaxDD |
 |---|---|---|---|
-| ✅ Shipped defaults | +9.1% / 0.74 / -18% | +10.2% / 0.79 / -18% | +11.7% / 0.86 / -18% |
-| previous defaults (core 30%, top 6, 200-day) | +9.4% / 0.73 / -20% | +9.6% / 0.73 / -18% | +11.5% / 0.83 / -18% |
+| ✅ Shipped defaults | +9.1% / 0.74 / -18% | +10.1% / 0.79 / -18% | +11.6% / 0.86 / -18% |
+| previous defaults (core 30%, top 6, 200-day) | +9.4% / 0.74 / -20% | +9.6% / 0.73 / -18% | +11.5% / 0.83 / -18% |
 | no core sleeve (100% rotation) | +7.9% / 0.69 / -14% | +7.9% / 0.69 / -15% | +9.7% / 0.80 / -15% |
-| fixed SPY core instead of adaptive | +8.2% / 0.76 / -17% | +8.0% / 0.74 / -16% | +9.8% / 0.87 / -16% |
-| 'growth' preset: fixed QQQ core | +10.7% / 0.86 / -18% | +11.8% / 0.91 / -18% | +13.9% / 1.02 / -18% |
-| 'aggressive' preset: 50% in 2x SPY/QQQ (SSO/QLD), trend-timed | +14.4% / 0.78 / -28% | +15.5% / 0.80 / -28% | +17.6% / 0.86 / -28% |
-| aggressive + 15% vol cap (rejected) | +9.7% / 0.73 / -23% | +9.8% / 0.73 / -23% | +10.9% / 0.78 / -23% |
+| fixed SPY core instead of adaptive | +8.2% / 0.76 / -17% | +8.0% / 0.74 / -16% | +9.8% / 0.86 / -16% |
+| 'growth' preset: fixed QQQ core | +10.7% / 0.86 / -18% | +11.7% / 0.91 / -18% | +13.8% / 1.02 / -18% |
+| 'aggressive' preset: 50% in 2x SPY/QQQ (SSO/QLD), trend-timed | +14.4% / 0.78 / -28% | +15.5% / 0.80 / -28% | +17.5% / 0.86 / -28% |
+| aggressive + 15% vol cap (rejected) | +9.7% / 0.73 / -23% | +9.8% / 0.72 / -23% | +10.9% / 0.78 / -23% |
 | single rebalance tranche (no stagger) | +8.8% / 0.72 / -18% | +9.6% / 0.75 / -19% | +11.8% / 0.88 / -17% |
-| no cluster cap | +9.1% / 0.74 / -18% | +10.2% / 0.79 / -18% | +11.7% / 0.86 / -18% |
+| no cluster cap | +9.1% / 0.74 / -18% | +10.1% / 0.79 / -18% | +11.6% / 0.86 / -18% |
 | top 5 / weekly (previous defaults) | +9.7% / 0.74 / -19% | +10.7% / 0.78 / -18% | +12.2% / 0.85 / -18% |
-| defensive asset by momentum (TLT/IEF/GLD) | +9.7% / 0.72 / -26% | +10.8% / 0.79 / -26% | +12.8% / 0.89 / -26% |
-| breadth regime switch (<40% → all defensive) | +8.5% / 0.72 / -20% | +9.8% / 0.81 / -15% | +11.0% / 0.86 / -15% |
+| defensive asset by momentum (TLT/IEF/GLD) | +9.7% / 0.72 / -26% | +10.8% / 0.79 / -26% | +12.8% / 0.88 / -26% |
+| breadth regime switch (<40% → all defensive) | +8.4% / 0.72 / -20% | +9.8% / 0.80 / -15% | +10.9% / 0.85 / -15% |
 | portfolio vol target 12% | +7.5% / 0.72 / -16% | +7.8% / 0.73 / -16% | +8.8% / 0.79 / -16% |
 | daily rebalance + hysteresis | +9.1% / 0.73 / -19% | +10.2% / 0.80 / -17% | +11.7% / 0.86 / -17% |
-| + mean-reversion sleeve 25% | +8.6% / 0.69 / -18% | +9.8% / 0.76 / -18% | +11.3% / 0.84 / -18% |
-| include 1-month lookback | +9.1% / 0.73 / -18% | +9.6% / 0.76 / -18% | +11.1% / 0.83 / -18% |
-| equal weights instead of inverse-vol | +9.7% / 0.75 / -19% | +10.7% / 0.80 / -20% | +12.2% / 0.86 / -20% |
+| + mean-reversion sleeve 25% | +8.5% / 0.69 / -18% | +9.7% / 0.76 / -18% | +11.3% / 0.84 / -18% |
+| include 1-month lookback | +9.0% / 0.73 / -18% | +9.6% / 0.76 / -18% | +11.1% / 0.83 / -18% |
+| equal weights instead of inverse-vol | +9.7% / 0.75 / -19% | +10.7% / 0.80 / -20% | +12.1% / 0.86 / -20% |
 
 _Past performance is not a promise of future results._

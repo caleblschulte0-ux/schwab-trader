@@ -1,6 +1,6 @@
-# Backtest 2008-01-01 -> 2026-11-27 (preset: guarded_growth, exactly what the bot trades)
+# Backtest 2008-01-01 -> 2026-12-04 (preset: guarded_growth, exactly what the bot trades)
 
-Period: 2008-01-02 -> 2026-11-27 (18.88 yrs)   start $1,000 -> end $9,112
+Period: 2008-01-02 -> 2026-12-04 (18.9 yrs)   start $1,000 -> end $9,100
 
 | Metric | Strategy | SPY buy&hold |
 |---|---:|---:|
@@ -10,7 +10,7 @@ Period: 2008-01-02 -> 2026-11-27 (18.88 yrs)   start $1,000 -> end $9,112
 | Sortino | 1.07 | - |
 | Max drawdown | -22.0% (2023-03-15) | -51.9% |
 | Calmar | 0.56 | - |
-| Losing months | 40% | - |
+| Losing months | 41% | - |
 | Losing 12-month stretches | 18% (worst -18.6%) | - |
 | Losing calendar years | 21% | - |
 | Longest time below a previous high | 25 months | - |
@@ -36,6 +36,6 @@ Period: 2008-01-02 -> 2026-11-27 (18.88 yrs)   start $1,000 -> end $9,112
 | 2023 | +16.8% | +26.2% |
 | 2024 | +18.6% | +24.9% |
 | 2025 | +17.2% | +17.7% |
-| 2026 | +12.9% | +7.6% |
+| 2026 | +12.8% | +7.6% |
 
 _Assumptions: fills at the close, 5 bps slippage per side, zero commissions, cash earns 0%, dividends reinvested (adjusted closes). Past performance is not a promise of future results._
