@@ -1,24 +1,13 @@
 {
-  "market_risk": 1,
-  "market_reason": "Tech/AI-led selloff (Nasdaq 100 -2%), a Fed rate hike expected Dec 9, Hormuz still blocked, and the first regional bank failure tied to apartment debt. All of this is widely known and largely priced, so none of it is a crisis-grade shock.",
-  "market_evidence": [
-    9,
-    108,
-    113,
-    90,
-    22,
-    39
-  ],
-  "market_headlines": [
-    "Stock Market Today, Dec. 7: Nasdaq Tumbles as Nvidia's CEO Controversy and Anthropic's AI Slowdown Warning Rattle Wall Street - Yahoo Finance",
-    "Nasdaq 100 slides 2% on tech sell-off - Breakingthenews.net",
-    "Wall Street drops as AI growth worries mount, Tesla tumbles - Reuters"
-  ],
+  "market_risk": 0,
+  "market_reason": "",
+  "market_evidence": [],
+  "market_headlines": [],
   "vetoes": [],
-  "summary": "Tech stocks fell on AI growth worries and a Fed hike is nearly certain this week. A mid-size Indiana bank (United Fidelity) failed on apartment-loan losses, but the failure looks contained and no portfolio ETF has direct exposure that justifies a veto.",
+  "summary": "News is dominated by an expected Fed rate hike, 10-year yields near 5%, and a tech rebound after Nvidia weakness, all widely known and priced. Oil is volatile on Middle East supply concerns and new Iran shipping sanctions, and regional bank failures are being discussed, but none is a fresh, material shock that justifies a risk level or a veto.",
   "dropped": [],
-  "date": "2026-12-07",
-  "generated_utc": "2026-12-08T02:56:25Z",
-  "n_headlines": 187,
+  "date": "2026-12-08",
+  "generated_utc": "2026-12-09T00:01:58Z",
+  "n_headlines": 164,
   "model": "claude-sonnet-5"
 }
