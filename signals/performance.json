@@ -1,19 +1,19 @@
 {
   "account": {
     "cash": 0.52,
-    "equity": 916.45
+    "equity": 916.75
   },
   "equity": {
-    "cagr": -0.33871944223259565,
-    "days": 77,
-    "end": "2026-12-08",
-    "end_equity": 916.45,
+    "cagr": -0.3341848732925464,
+    "days": 78,
+    "end": "2026-12-09",
+    "end_equity": 916.75,
     "max_drawdown": -0.1401799976623681,
-    "n_points": 53,
-    "sharpe": -2.7278659317797103,
+    "n_points": 54,
+    "sharpe": -2.690982446028182,
     "start": "2026-09-22",
     "start_equity": 1000.0,
-    "total_return": -0.0835499999999999
+    "total_return": -0.08325000000000005
   },
   "equity_curve": [
     [
@@ -227,63 +227,67 @@
     [
       "2026-12-08",
       916.45
+    ],
+    [
+      "2026-12-09",
+      916.75
     ]
   ],
   "mode": "sim",
   "positions": [
     {
-      "market_value": 716.8,
+      "market_value": 716.88,
       "qty": 7.837322,
       "symbol": "BIL",
-      "unrealized_plpc": -0.000687
+      "unrealized_plpc": -0.000578
     },
     {
       "market_value": 13.9,
       "qty": 0.101323,
       "symbol": "USO",
-      "unrealized_plpc": -0.107094
+      "unrealized_plpc": -0.106768
     },
     {
-      "market_value": 18.25,
+      "market_value": 18.24,
       "qty": 0.609492,
       "symbol": "UUP",
-      "unrealized_plpc": -0.002498
+      "unrealized_plpc": -0.003497
     },
     {
-      "market_value": 17.03,
+      "market_value": 17.35,
       "qty": 0.108079,
       "symbol": "XBI",
-      "unrealized_plpc": 0.025286
+      "unrealized_plpc": 0.044482
     },
     {
-      "market_value": 29.27,
+      "market_value": 29.64,
       "qty": 0.572467,
       "symbol": "XLB",
-      "unrealized_plpc": -0.037481
+      "unrealized_plpc": -0.025244
     },
     {
-      "market_value": 29.45,
+      "market_value": 29.52,
       "qty": 0.46994,
       "symbol": "XLE",
-      "unrealized_plpc": -0.005341
+      "unrealized_plpc": -0.002801
     },
     {
-      "market_value": 22.14,
+      "market_value": 22.07,
       "qty": 0.39269,
       "symbol": "XLF",
-      "unrealized_plpc": -0.03505
+      "unrealized_plpc": -0.03796
     },
     {
-      "market_value": 32.99,
+      "market_value": 32.78,
       "qty": 0.358665,
       "symbol": "XLP",
-      "unrealized_plpc": 0.01414
+      "unrealized_plpc": 0.007635
     },
     {
-      "market_value": 36.1,
+      "market_value": 35.85,
       "qty": 0.195029,
       "symbol": "XLV",
-      "unrealized_plpc": 0.092343
+      "unrealized_plpc": 0.08473
     }
   ],
   "trades": {
@@ -295,5 +299,5 @@
     "total_pnl": -83.35,
     "win_rate": 0.2608695652173913
   },
-  "updated_utc": "2026-12-09T00:02:59Z"
+  "updated_utc": "2026-12-10T04:05:21Z"
 }

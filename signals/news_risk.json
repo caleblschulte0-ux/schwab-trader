@@ -4,10 +4,10 @@
   "market_evidence": [],
   "market_headlines": [],
   "vetoes": [],
-  "summary": "News is dominated by an expected Fed rate hike, 10-year yields near 5%, and a tech rebound after Nvidia weakness, all widely known and priced. Oil is volatile on Middle East supply concerns and new Iran shipping sanctions, and regional bank failures are being discussed, but none is a fresh, material shock that justifies a risk level or a veto.",
+  "summary": "The Fed's widely anticipated quarter-point hike and signal of more hikes in 2027 left the S&P 500 near flat and futures higher. Oil is drifting lower on supply, tanker attacks were downplayed, and a possible shutdown, tariff and impeachment headlines are not new market-moving shocks for these ETFs.",
   "dropped": [],
-  "date": "2026-12-08",
-  "generated_utc": "2026-12-09T00:01:58Z",
-  "n_headlines": 164,
+  "date": "2026-12-09",
+  "generated_utc": "2026-12-10T04:04:30Z",
+  "n_headlines": 190,
   "model": "claude-sonnet-5"
 }
