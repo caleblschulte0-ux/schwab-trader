@@ -1,13 +1,23 @@
 {
-  "market_risk": 0,
-  "market_reason": "",
-  "market_evidence": [],
-  "market_headlines": [],
+  "market_risk": 1,
+  "market_reason": "A roughly 3% S&P 500 drop on AI-financing fears and a Fed rate hike with more hikes signaled is a sharp but widely reported selloff. It is not crisis-grade.",
+  "market_evidence": [
+    11,
+    113,
+    4,
+    5,
+    19
+  ],
+  "market_headlines": [
+    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
+    "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - Scripps News",
+    "Stock market tanks over A.I. buildout concerns - NBC News"
+  ],
   "vetoes": [],
-  "summary": "The Fed's widely anticipated quarter-point hike and signal of more hikes in 2027 left the S&P 500 near flat and futures higher. Oil is drifting lower on supply, tanker attacks were downplayed, and a possible shutdown, tariff and impeachment headlines are not new market-moving shocks for these ETFs.",
+  "summary": "The Fed hiked again and signaled more, and an AI-funding scare led by Nvidia pushed US stocks down about 3%, with bonds and the dollar rising. Oil is sliding on Iran de-escalation hopes. The portfolio is 78% T-bills, so exposure is small and no ETF faces a concrete fund-specific shock.",
   "dropped": [],
-  "date": "2026-12-09",
-  "generated_utc": "2026-12-10T04:04:30Z",
-  "n_headlines": 190,
+  "date": "2026-12-11",
+  "generated_utc": "2026-12-11T06:33:20Z",
+  "n_headlines": 187,
   "model": "claude-sonnet-5"
 }
