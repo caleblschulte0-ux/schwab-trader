@@ -1,23 +1,23 @@
 {
   "market_risk": 1,
-  "market_reason": "A roughly 3% S&P 500 drop on AI-financing fears and a Fed rate hike with more hikes signaled is a sharp but widely reported selloff. It is not crisis-grade.",
+  "market_reason": "Broad tech-led selloff earlier in the week after a hawkish Fed rate hike, with a partial rebound Friday and a sharp oil drop on Iran de-escalation hopes. Nothing here is crisis-grade.",
   "market_evidence": [
-    11,
-    113,
-    4,
-    5,
-    19
+    2,
+    12,
+    18,
+    35,
+    40
   ],
   "market_headlines": [
-    "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen - Reuters",
-    "The S&P 500 sinks 2.9%, and the Dow drops 1,500 in a wipeout on Wall Street as inflation stays high - Scripps News",
-    "Stock market tanks over A.I. buildout concerns - NBC News"
+    "Stock Market Today, December 11 : Wall Street Rebounds After the Year\u2019s Broadest Selloff, Gold at $ 3,726 - Eurasia Business News",
+    "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street - Yahoo Finance",
+    "Federal Reserve delivers a December chill to Wall Street - Fox Business"
   ],
   "vetoes": [],
-  "summary": "The Fed hiked again and signaled more, and an AI-funding scare led by Nvidia pushed US stocks down about 3%, with bonds and the dollar rising. Oil is sliding on Iran de-escalation hopes. The portfolio is 78% T-bills, so exposure is small and no ETF faces a concrete fund-specific shock.",
+  "summary": "Stocks bounced Friday after the week's broad selloff and the Fed's hike. Oil fell 6-8% to four-month lows on Iran peace hopes and Netanyahu's departure, which is a headwind for XLE and USO but is already priced and not a veto-level event.",
   "dropped": [],
-  "date": "2026-12-11",
-  "generated_utc": "2026-12-11T06:33:20Z",
-  "n_headlines": 187,
+  "date": "2026-12-12",
+  "generated_utc": "2026-12-12T06:30:39Z",
+  "n_headlines": 183,
   "model": "claude-sonnet-5"
 }
