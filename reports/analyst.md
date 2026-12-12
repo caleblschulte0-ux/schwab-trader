@@ -1,90 +1,41 @@
-# Analyst review — week of 2026-12-05
-
-_Covers the sim book through the last close, 2026-12-04. Top finding: the decision loop
-that was stalled for two weeks in the prior review is running again — a new target set
-and real trades landed on 2026-12-03. See "Anomalies checked" #1._
-
-## What it holds, and why
-
-Still **guarded_growth**, but the book actually turned over this week:
-
-- **~78% in BIL (T-bills)** ($716.64 of $918.47 equity). Two things are driving this,
-  per `STRATEGY.md`: (1) the **core sleeve has no pick** — `regime.core` is `null`
-  because none of SPY/QQQ/EFA is currently above its 150-day average, so the whole
-  core allocation defaults to T-bills rather than sitting in an index fund; and (2) the
-  **credit-stress signal** (`HYG/IEF` below their 50-day average) is still active
-  (`regime.credit_stress: true`), halving the risk budget on top of that. Market
-  breadth is weak too (`regime.breadth: 0.379` — under 40% of the universe is
-  trending up), consistent with a genuinely defensive regime rather than a glitch.
-- **The leveraged core position (SSO) was closed on 2026-12-03** — it shows up in
-  `track_record.md` as a closed round-trip (entered 2026-11-10, exited 2026-12-03,
-  -4.50%). That's the core sleeve correctly unwinding now that no core candidate
-  qualifies, exactly as the strategy prescribes.
-- **~22% in an 8-name momentum rotation**: `USO, UUP, XBI, XLB, XLE, XLF, XLP, XLV` —
-  oil, the dollar, biotech, materials, financials, staples, energy and healthcare.
-  `DBC` (commodities) was dropped this week after breaking its 150-day average
-  (flagged across all 5 staggered tranches as a "trend-break exit" in
-  `signals/targets.json`), and `XLP`, `UUP`, `XLB`, `XLF` were added in the tranche-5
-  rebalance. Holdings match the latest targets closely; the small gaps (XLV running
-  ~0.5pt heavy after a +9.4% unrealized gain, XLE/XLB a bit off-target) are just two
-  days of price drift since the 12-03 rebalance, not a reconciliation problem.
-- Mean-reversion sleeve remains empty, matching the 18-year backtest (0 round-trips) —
-  expected, not a flag.
-
-## Live vs. backtest
-
-`reports/backtest.md` (18.9 years, same preset/code path) shows +12.4% CAGR, Sharpe
-0.78, a -22.0% max drawdown, and losing months 40% of the time. The live sim book is
-now ~10.5 weeks old (since 2026-09-22): equity has gone $1,000 → $918.47, **-8.15%
-total** (`track_record.md`), with a **-14.0%** max drawdown — inside the backtest's
-range, if on the weak side for such a short stretch. Monthly returns were down three
-months running (Sep -0.50%, Oct -4.12%, Nov -4.08%) before turning positive in December
-(+0.37% so far). The reported -34.6% "CAGR" and -2.71 "Sharpe" are this ~10-week window
-annualized — still too short a sample to mean anything on their own, and they should
-not be read as a forecast.
-
-Trade-level stats picked up two closed round-trips since the stall broke (SSO and DBC,
-both closed 2026-12-03): 46 trades, 26% win rate, profit factor 0.07, expectancy
--1.81/trade, 81 fills, $4,491 traded, average cost +5.0 bps (matches the backtest's 5
-bps slippage assumption), 22 wash-sale pairs (irrelevant in this sim/IRA-style context).
-The win rate and expectancy are weak, but the sample is still only 46 trades over 10
-weeks in a choppy, defensive-leaning stretch — not enough to judge the rotation sleeve
-against its 18-year track record yet.
-
-## Anomalies checked
-
-1. **The multi-week stall is resolved.** `signals/state.json` now shows
-   `last_decision_date` and `last_trade_date` both at **2026-12-03**, two trading
-   sessions after the next-day snapshot, with `last_run_utc` 2026-12-04T21:27:57Z
-   confirming the job still fires daily. `reports/today.md` for 2026-12-04 reads
-   "Outside trade window (market closed) — refreshing snapshot only," but that's a
-   single off-window day, not a repeat of the two-week pattern flagged previously — a
-   real decision and real fills landed just one session earlier. Worth a glance next
-   week to confirm it wasn't a one-off recovery.
-2. **Holdings vs. targets: consistent with normal drift, not a mismatch.** Comparing
-   `signals/holdings.json` to `signals/targets.json` (both dated around 2026-12-03),
-   dollar weights track the targets within roughly half a point per name — fully
-   explained by two days of price movement (XLV +9.4%, XBI +7.0% unrealized) since the
-   last rebalance.
-3. **Not halted.** No `halted` key in `signals/state.json`. Drawdown from the
-   high-water mark ($1,029.15) to current equity ($918.47) is about -10.8%, well below
-   the 40% kill-switch threshold for `guarded_growth`.
-4. **News risk has normalized.** `signals/news_risk.json` (generated
-   2026-12-04T09:00:18Z) reads `market_risk: 0` ("normal") — down from elevated/serious
-   readings in prior weeks — citing AI-revenue jitters and a bank failure as
-   idiosyncratic, not crisis-grade. No vetoes. `signals/alert.json` is still dated
-   2026-11-20 (a SPY/QQQ selloff flag) and hasn't refreshed since; that's expected if no
-   new single-day shock has met its trigger, but it's worth confirming that file updates
-   on calm days too, not just on alerts.
-5. **Wash sales**: 22 pairs noted in `reports/paper_ledger.md`; immaterial in this sim
-   context (IRA-style, no real tax consequence).
+# Weekly analyst review (2026-12-12)
 
 ## Bottom line
+The bot is up to date on paper but is down **-8.3%** since the sim began on 2026-09-22 ($1,000 → about $917). It is mostly in T-bills right now, and the signal file looks stale. Check the run schedule (see Anomalies).
 
-The book did what the strategy says it should in a weak, credit-stressed market: it
-closed its leveraged core position, dropped a trend-broken commodity holding, and
-parked the large majority of capital in T-bills. More importantly, last week's real
-problem — a decision loop stuck for two weeks because the scheduled run kept landing
-after the close — produced a fresh trade on 2026-12-03, so the scheduler issue appears
-fixed, or at least isn't currently blocking trades. One more week of clean daily
-decisions would confirm it's durable rather than a lucky catch.
+## What it holds and why
+- **About 78% is in BIL (T-bills), roughly $717.** The `guarded_growth` preset is running with its credit-stress flag on. HYG/IEF is below its 50-day average, so risk exposure is halved. Market breadth is only 38%, and the regime is not risk-off.
+- **The other ~22% is eight momentum ETFs.** Each is positive on 3-6-12-month momentum and above its 150-day average. They are inverse-volatility weighted at 1.5–3.8% each:
+  - XLP, XLB, XLV, XLF, XLE
+  - UUP, XBI, USO
+- **The core slice is empty (`core: null`).** None of SPY, QQQ or EFA passes its trend filter, so that half of the book is also in T-bills.
+- The last rebalance on 2026-12-03 dropped DBC, which broke its trend. It added XLP, UUP, XLB and XLF.
+- Several positions are under water: USO -16%, XLF -7%, XLE -7%, XLB -6%. XLV (+6%) and XBI (+2%) are the winners. These are small slices, so the dollar impact is small.
+
+## Live vs backtest
+| | Live (11 weeks) | Backtest |
+|---|---|---|
+| Return | -8.3% (annualised -33%, not meaningful over 11 weeks) | +12.4% CAGR, 2026 YTD +12.8% |
+| Max drawdown | -14.0% | -22% worst in 18 years |
+| Losing months | 3 of 4 (the current month is +0.2%) | 41% of months lose |
+
+- The drawdown is inside the backtested range, but the start has been bad. The kill switch at 40% below the high-water mark is far away.
+- **Almost all of the damage came from 2x funds in late Oct and early Nov.**
+  - QLD lost about $39 across its lots, including a single -$35 lot (-15%) sold on 2026-10-30.
+  - SSO lost about $23 in a round trip.
+  - Together that is more than 70% of the -$83 closed-trade loss.
+- Trend exits then rotated the book into T-bills, so it largely missed the rebound. That is the expected cost of a trend filter, not a code fault.
+- The 46 closed trades have a 26% win rate and a profit factor of 0.07. Most are small lots and the sample is tiny, so this says little about the strategy.
+- Execution cost is +5.0 bps per fill, which matches the backtest assumption.
+- The news layer has not fired yet, so there is no scorecard.
+
+## Anomalies and things to check
+1. **Stale signals.** `targets.json` is dated 2026-12-03, but today is 12-12. The equity curve has points through 12-09 and none for 12-01, 12-02, 12-10 or 12-11. Holdings were refreshed on 12-12. A strategy step is due every trading day, so either the runs stalled or the signal file is not being rewritten. Check the scheduler logs. Since the book is mostly BIL, the cost is low for now.
+2. **Equity mismatch.** The track record says $916.75 (as of 12-09). The ledger and holdings say $910.59 (12-12). That is a drop of about $6 from 12-09 to 12-12, which fits the weak USO, XLE and XLF positions. It is worth confirming it is a real move and not a data-source difference.
+3. **Holdings match targets.** BIL is 78.7% of equity against a 78.1% target. Every target ETF is held, and nothing is held that is not a target. The ETF weights differ only by price drift (for example XLV $35 vs about $31.5 targeted). No position is unmanaged.
+4. **Halted state.** Nothing here shows a halt. `targets.json` reports `rebalanced: true`, and the drawdown is nowhere near the kill switch. I did not read `signals/state.json`, so I could not confirm that `halted` is absent.
+5. **Tax note.** The report counts 22 possible wash sales, but its table lists 20 rows. That is only relevant in a taxable account.
+6. **Live gate.** The strategy rules require 20 clean paper runs before going live. The missing days above may matter for that count.
+
+## Verdict
+Nothing is broken in the holdings logic. The bot is defensively positioned, as the credit-stress and weak-breadth rules intend. The concerns are the apparently stalled daily runs since 12-03 and the early losses from the 2x funds. Fix the scheduling first, then keep watching the results.
