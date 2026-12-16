@@ -1,99 +1,99 @@
 {
   "buying_power": 0.52,
   "cash": 0.52,
-  "equity": 909.54,
+  "equity": 907.91,
   "mode": "sim",
   "positions": [
     {
       "avg_entry": 91.5229,
-      "last": 91.52,
+      "last": 91.54,
       "managed": true,
-      "market_value": 717.27,
+      "market_value": 717.43,
       "qty": 7.837322,
       "symbol": "BIL",
-      "unrealized_pct": -0.0,
-      "unrealized_pl": -0.02
+      "unrealized_pct": 0.02,
+      "unrealized_pl": 0.13
     },
     {
       "avg_entry": 153.622,
-      "last": 129.57,
+      "last": 132.34,
       "managed": true,
-      "market_value": 13.13,
+      "market_value": 13.41,
       "qty": 0.101323,
       "symbol": "USO",
-      "unrealized_pct": -15.66,
-      "unrealized_pl": -2.44
+      "unrealized_pct": -13.85,
+      "unrealized_pl": -2.16
     },
     {
       "avg_entry": 30.025,
-      "last": 30.3,
+      "last": 30.5,
       "managed": true,
-      "market_value": 18.47,
+      "market_value": 18.59,
       "qty": 0.609492,
       "symbol": "UUP",
-      "unrealized_pct": 0.92,
-      "unrealized_pl": 0.17
+      "unrealized_pct": 1.58,
+      "unrealized_pl": 0.29
     },
     {
       "avg_entry": 153.6839,
-      "last": 155.89,
+      "last": 156.5,
       "managed": true,
-      "market_value": 16.85,
+      "market_value": 16.91,
       "qty": 0.108079,
       "symbol": "XBI",
-      "unrealized_pct": 1.44,
-      "unrealized_pl": 0.24
+      "unrealized_pct": 1.83,
+      "unrealized_pl": 0.3
     },
     {
       "avg_entry": 53.121,
-      "last": 49.1,
+      "last": 47.94,
       "managed": true,
-      "market_value": 28.11,
+      "market_value": 27.44,
       "qty": 0.572467,
       "symbol": "XLB",
-      "unrealized_pct": -7.57,
-      "unrealized_pl": -2.3
+      "unrealized_pct": -9.75,
+      "unrealized_pl": -2.97
     },
     {
       "avg_entry": 62.9965,
-      "last": 58.28,
+      "last": 57.19,
       "managed": true,
-      "market_value": 27.39,
+      "market_value": 26.88,
       "qty": 0.46994,
       "symbol": "XLE",
-      "unrealized_pct": -7.49,
-      "unrealized_pl": -2.22
+      "unrealized_pct": -9.22,
+      "unrealized_pl": -2.73
     },
     {
       "avg_entry": 58.4175,
-      "last": 53.66,
+      "last": 53.17,
       "managed": true,
-      "market_value": 21.07,
+      "market_value": 20.88,
       "qty": 0.39269,
       "symbol": "XLF",
-      "unrealized_pct": -8.14,
-      "unrealized_pl": -1.87
+      "unrealized_pct": -8.98,
+      "unrealized_pl": -2.06
     },
     {
       "avg_entry": 90.6976,
-      "last": 89.05,
+      "last": 87.72,
       "managed": true,
-      "market_value": 31.94,
+      "market_value": 31.46,
       "qty": 0.358665,
       "symbol": "XLP",
-      "unrealized_pct": -1.82,
-      "unrealized_pl": -0.59
+      "unrealized_pct": -3.28,
+      "unrealized_pl": -1.07
     },
     {
       "avg_entry": 169.4523,
-      "last": 178.4,
+      "last": 176.34,
       "managed": true,
-      "market_value": 34.79,
+      "market_value": 34.39,
       "qty": 0.195029,
       "symbol": "XLV",
-      "unrealized_pct": 5.28,
-      "unrealized_pl": 1.75
+      "unrealized_pct": 4.06,
+      "unrealized_pl": 1.34
     }
   ],
-  "updated_utc": "2026-12-16T06:30:39Z"
+  "updated_utc": "2026-12-16T21:40:59Z"
 }

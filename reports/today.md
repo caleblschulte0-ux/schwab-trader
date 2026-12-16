@@ -1,8 +1,8 @@
 # Executor run — 2026-12-16 no-op
 
 ```
-=== Executor | SIM | preset=guarded_growth | 2026-12-16 06:30Z ===
+=== Executor | SIM | preset=guarded_growth | 2026-12-16 21:40Z ===
 no ALPACA_API_KEY/SECRET: trading the built-in simulator (signals/sim_account.json) at Yahoo prices. Add Alpaca keys (SETUP.md) to trade a real paper/live account.
-Outside trade window (market closed) -- refreshing snapshot only. next_close=2026-12-16T16:00:00-05:00
-equity=$909.54 cash=$0.52 positions=9
+Outside trade window (market closed) -- refreshing snapshot only. next_close=2026-12-17T16:00:00-05:00
+equity=$907.91 cash=$0.52 positions=9
 ```
