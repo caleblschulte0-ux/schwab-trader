@@ -1,23 +1,24 @@
 {
   "market_risk": 1,
-  "market_reason": "Broad tech-led selloff earlier in the week after a hawkish Fed rate hike, with a partial rebound Friday and a sharp oil drop on Iran de-escalation hopes. Nothing here is crisis-grade.",
+  "market_reason": "Equities are in a correction, with the Nasdaq-100 forming a death cross and the S&P 500 at its lowest close since April. Fed rate-hike bets and sticky inflation are adding pressure. The selling is orderly and mostly priced, with no crisis-grade shock.",
   "market_evidence": [
-    2,
-    12,
-    18,
-    35,
-    40
+    3,
+    8,
+    102,
+    107,
+    14,
+    17
   ],
   "market_headlines": [
-    "Stock Market Today, December 11 : Wall Street Rebounds After the Year\u2019s Broadest Selloff, Gold at $ 3,726 - Eurasia Business News",
-    "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street - Yahoo Finance",
-    "Federal Reserve delivers a December chill to Wall Street - Fox Business"
+    "Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News - Investor's Business Daily",
+    "Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market - MarketWatch",
+    "Nasdaq-100 forms \u2018death cross\u2019 in worrying sign for tech stocks - MarketWatch"
   ],
   "vetoes": [],
-  "summary": "Stocks bounced Friday after the week's broad selloff and the Fed's hike. Oil fell 6-8% to four-month lows on Iran peace hopes and Netanyahu's departure, which is a headwind for XLE and USO but is already priced and not a veto-level event.",
+  "summary": "Stocks are weak on Fed hike expectations, sticky inflation, AI and chip jitters, and recession worries. Oil is at four-month lows on oversupply, which hurts XLE and USO but is not a new shock. No headline justifies a veto.",
   "dropped": [],
-  "date": "2026-12-12",
-  "generated_utc": "2026-12-12T06:30:39Z",
-  "n_headlines": 183,
+  "date": "2026-12-16",
+  "generated_utc": "2026-12-16T06:30:27Z",
+  "n_headlines": 181,
   "model": "claude-sonnet-5"
 }
