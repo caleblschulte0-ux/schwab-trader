@@ -1,59 +1,59 @@
 {
   "buying_power": 0.2,
   "cash": 0.2,
-  "equity": 910.33,
+  "equity": 910.26,
   "mode": "sim",
   "positions": [
     {
       "avg_entry": 91.5309,
-      "last": 91.545,
+      "last": 91.54,
       "managed": true,
-      "market_value": 813.51,
+      "market_value": 813.47,
       "qty": 8.886445,
       "symbol": "BIL",
-      "unrealized_pct": 0.02,
-      "unrealized_pl": 0.13
+      "unrealized_pct": 0.01,
+      "unrealized_pl": 0.08
     },
     {
       "avg_entry": 30.025,
-      "last": 30.385,
+      "last": 30.34,
       "managed": true,
-      "market_value": 13.02,
+      "market_value": 13.0,
       "qty": 0.428572,
       "symbol": "UUP",
-      "unrealized_pct": 1.2,
-      "unrealized_pl": 0.15
+      "unrealized_pct": 1.05,
+      "unrealized_pl": 0.13
     },
     {
       "avg_entry": 153.6839,
-      "last": 161.5,
+      "last": 160.52,
       "managed": true,
-      "market_value": 17.45,
+      "market_value": 17.35,
       "qty": 0.108079,
       "symbol": "XBI",
-      "unrealized_pct": 5.09,
-      "unrealized_pl": 0.84
+      "unrealized_pct": 4.45,
+      "unrealized_pl": 0.74
     },
     {
       "avg_entry": 90.6976,
-      "last": 87.852,
+      "last": 88.02,
       "managed": true,
-      "market_value": 31.51,
+      "market_value": 31.57,
       "qty": 0.358665,
       "symbol": "XLP",
-      "unrealized_pct": -3.14,
-      "unrealized_pl": -1.02
+      "unrealized_pct": -2.95,
+      "unrealized_pl": -0.96
     },
     {
       "avg_entry": 169.4523,
-      "last": 177.6,
+      "last": 177.8,
       "managed": true,
-      "market_value": 34.64,
+      "market_value": 34.68,
       "qty": 0.195029,
       "symbol": "XLV",
-      "unrealized_pct": 4.81,
-      "unrealized_pl": 1.59
+      "unrealized_pct": 4.93,
+      "unrealized_pl": 1.63
     }
   ],
-  "updated_utc": "2026-12-17T18:22:52Z"
+  "updated_utc": "2026-12-17T22:27:56Z"
 }
