@@ -1,48 +1,40 @@
 {
-  "capital": 917.15,
-  "date": "2026-12-03",
+  "capital": 910.42,
+  "date": "2026-12-17",
   "mean_reversion": [],
   "mode": "SIM",
   "momentum": [
-    "USO",
     "UUP",
     "XBI",
-    "XLB",
-    "XLE",
-    "XLF",
     "XLP",
     "XLV"
   ],
   "notes": [
-    "tranche 1/5 momentum trend-break exit: ['DBC']",
-    "tranche 2/5 momentum trend-break exit: ['DBC']",
-    "tranche 3/5 momentum trend-break exit: ['DBC']",
-    "tranche 4/5 momentum trend-break exit: ['DBC']",
-    "tranche 5/5 momentum rebalance: +['XLP', 'UUP', 'XLB', 'XLF'] -['DBC']",
+    "tranche 1/5 momentum trend-break exit: ['USO', 'XLE', 'XLB', 'XLF']",
+    "tranche 2/5 momentum trend-break exit: ['USO', 'XLE', 'XLB', 'XLF']",
+    "tranche 3/5 momentum trend-break exit: ['USO', 'XLE', 'XLB', 'XLF']",
+    "tranche 4/5 momentum trend-break exit: ['USO', 'XLE', 'XLB']",
+    "tranche 5/5 momentum trend-break exit: ['USO', 'XLE', 'XLB', 'XLF']",
     "credit stress (HYG/IEF below 50d avg): risk exposure x0.50",
-    "defensive 78% -> ['BIL']"
+    "defensive 90% -> ['BIL']"
   ],
   "preset": "guarded_growth",
-  "rebalanced": true,
+  "rebalanced": false,
   "regime": {
-    "breadth": 0.379,
+    "breadth": 0.207,
     "core": null,
     "credit_stress": true,
     "defensive": [
       "BIL"
     ],
-    "exposure": 0.219,
+    "exposure": 0.1,
     "risk_off": false
   },
   "weights": {
-    "BIL": 0.78125,
-    "USO": 0.015416,
-    "UUP": 0.019959,
-    "XBI": 0.018685,
-    "XLB": 0.035906,
-    "XLE": 0.027118,
-    "XLF": 0.029809,
-    "XLP": 0.037512,
-    "XLV": 0.034341
+    "BIL": 0.9,
+    "UUP": 0.014306,
+    "XBI": 0.017494,
+    "XLP": 0.035462,
+    "XLV": 0.032737
   }
 }

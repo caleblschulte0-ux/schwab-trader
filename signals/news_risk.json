@@ -1,24 +1,23 @@
 {
   "market_risk": 1,
-  "market_reason": "Equities are in a correction, with the Nasdaq-100 forming a death cross and the S&P 500 at its lowest close since April. Fed rate-hike bets and sticky inflation are adding pressure. The selling is orderly and mostly priced, with no crisis-grade shock.",
+  "market_reason": "Iran is escalating tanker attacks in the Gulf and oil is up about 3%. US bank stocks are in a sharp rout and the Fed is signaling more rate hikes. Equities are rallying strongly, so I see no market-wide shock.",
   "market_evidence": [
-    3,
-    8,
-    102,
-    107,
-    14,
-    17
+    34,
+    35,
+    118,
+    143,
+    18
   ],
   "market_headlines": [
-    "Stock Market Today: Dow Wipes Out 2026 Gains As Nvidia Shares Drop On More China Chip News - Investor's Business Daily",
-    "Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market - MarketWatch",
-    "Nasdaq-100 forms \u2018death cross\u2019 in worrying sign for tech stocks - MarketWatch"
+    "Oil prices up more than 3% as Middle East tanker attacks fan supply concerns - Reuters",
+    "Oil prices surge 3% as Iran escalates attacks on Middle East tankers - CNBC",
+    "Crude Oil Prices Rally As Attacks Against Tankers Continue in The Strait of Hormuz, Arabian Gulf - Moomoo"
   ],
   "vetoes": [],
-  "summary": "Stocks are weak on Fed hike expectations, sticky inflation, AI and chip jitters, and recession worries. Oil is at four-month lows on oversupply, which hurts XLE and USO but is not a new shock. No headline justifies a veto.",
+  "summary": "Tanker attacks in the Gulf and Iran's threats against US energy facilities are lifting oil, which helps XLE and USO but raises volatility. Bank stocks are under heavy pressure (XLF), but the news is not clearly new or crisis-grade, and tech is driving a broad rally.",
   "dropped": [],
-  "date": "2026-12-16",
-  "generated_utc": "2026-12-16T06:30:27Z",
-  "n_headlines": 181,
+  "date": "2026-12-17",
+  "generated_utc": "2026-12-17T18:22:36Z",
+  "n_headlines": 186,
   "model": "claude-sonnet-5"
 }

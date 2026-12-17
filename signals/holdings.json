@@ -1,99 +1,59 @@
 {
-  "buying_power": 0.52,
-  "cash": 0.52,
-  "equity": 907.91,
+  "buying_power": 0.2,
+  "cash": 0.2,
+  "equity": 910.33,
   "mode": "sim",
   "positions": [
     {
-      "avg_entry": 91.5229,
-      "last": 91.54,
+      "avg_entry": 91.5309,
+      "last": 91.545,
       "managed": true,
-      "market_value": 717.43,
-      "qty": 7.837322,
+      "market_value": 813.51,
+      "qty": 8.886445,
       "symbol": "BIL",
       "unrealized_pct": 0.02,
       "unrealized_pl": 0.13
     },
     {
-      "avg_entry": 153.622,
-      "last": 132.34,
-      "managed": true,
-      "market_value": 13.41,
-      "qty": 0.101323,
-      "symbol": "USO",
-      "unrealized_pct": -13.85,
-      "unrealized_pl": -2.16
-    },
-    {
       "avg_entry": 30.025,
-      "last": 30.5,
+      "last": 30.385,
       "managed": true,
-      "market_value": 18.59,
-      "qty": 0.609492,
+      "market_value": 13.02,
+      "qty": 0.428572,
       "symbol": "UUP",
-      "unrealized_pct": 1.58,
-      "unrealized_pl": 0.29
+      "unrealized_pct": 1.2,
+      "unrealized_pl": 0.15
     },
     {
       "avg_entry": 153.6839,
-      "last": 156.5,
+      "last": 161.5,
       "managed": true,
-      "market_value": 16.91,
+      "market_value": 17.45,
       "qty": 0.108079,
       "symbol": "XBI",
-      "unrealized_pct": 1.83,
-      "unrealized_pl": 0.3
-    },
-    {
-      "avg_entry": 53.121,
-      "last": 47.94,
-      "managed": true,
-      "market_value": 27.44,
-      "qty": 0.572467,
-      "symbol": "XLB",
-      "unrealized_pct": -9.75,
-      "unrealized_pl": -2.97
-    },
-    {
-      "avg_entry": 62.9965,
-      "last": 57.19,
-      "managed": true,
-      "market_value": 26.88,
-      "qty": 0.46994,
-      "symbol": "XLE",
-      "unrealized_pct": -9.22,
-      "unrealized_pl": -2.73
-    },
-    {
-      "avg_entry": 58.4175,
-      "last": 53.17,
-      "managed": true,
-      "market_value": 20.88,
-      "qty": 0.39269,
-      "symbol": "XLF",
-      "unrealized_pct": -8.98,
-      "unrealized_pl": -2.06
+      "unrealized_pct": 5.09,
+      "unrealized_pl": 0.84
     },
     {
       "avg_entry": 90.6976,
-      "last": 87.72,
+      "last": 87.852,
       "managed": true,
-      "market_value": 31.46,
+      "market_value": 31.51,
       "qty": 0.358665,
       "symbol": "XLP",
-      "unrealized_pct": -3.28,
-      "unrealized_pl": -1.07
+      "unrealized_pct": -3.14,
+      "unrealized_pl": -1.02
     },
     {
       "avg_entry": 169.4523,
-      "last": 176.34,
+      "last": 177.6,
       "managed": true,
-      "market_value": 34.39,
+      "market_value": 34.64,
       "qty": 0.195029,
       "symbol": "XLV",
-      "unrealized_pct": 4.06,
-      "unrealized_pl": 1.34
+      "unrealized_pct": 4.81,
+      "unrealized_pl": 1.59
     }
   ],
-  "updated_utc": "2026-12-16T21:40:59Z"
+  "updated_utc": "2026-12-17T18:22:52Z"
 }

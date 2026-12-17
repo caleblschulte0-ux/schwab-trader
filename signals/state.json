@@ -1,91 +1,66 @@
 {
   "bought_today": [
-    "BIL",
-    "UUP",
-    "XLP"
+    "BIL"
   ],
   "hwm": 1029.15,
-  "last_decision_date": "2026-12-03",
+  "last_decision_date": "2026-12-17",
   "last_mode": "SIM",
-  "last_run_utc": "2026-12-16T21:40:59Z",
-  "last_seen_date": "2026-12-16",
-  "last_trade_date": "2026-12-03",
+  "last_run_utc": "2026-12-17T18:22:52Z",
+  "last_seen_date": "2026-12-17",
+  "last_trade_date": "2026-12-17",
   "strategy": {
-    "mom_days_since_rebalance": 2,
+    "mom_days_since_rebalance": 3,
     "mom_holdings": [
-      "USO",
       "UUP",
       "XBI",
-      "XLB",
-      "XLE",
-      "XLF",
       "XLP",
       "XLV"
     ],
     "mr_positions": {},
     "tranches": [
       {
-        "days_since_rebalance": 2,
+        "days_since_rebalance": 3,
         "holdings": [
-          "USO",
-          "XLE",
           "XLV",
           "XBI",
-          "XLP",
-          "XLB",
-          "XLF"
+          "XLP"
         ],
         "next_offset": 0
       },
       {
-        "days_since_rebalance": 4,
+        "days_since_rebalance": 5,
         "holdings": [
-          "USO",
-          "XLE",
           "XLV",
           "XBI",
-          "XLP",
-          "XLB",
-          "XLF"
+          "XLP"
         ],
         "next_offset": 0
       },
       {
-        "days_since_rebalance": 6,
+        "days_since_rebalance": 7,
         "holdings": [
-          "USO",
-          "XLE",
           "XLV",
           "XBI",
-          "XLP",
-          "XLB",
-          "XLF"
+          "XLP"
         ],
         "next_offset": 0
       },
       {
-        "days_since_rebalance": 8,
+        "days_since_rebalance": 9,
         "holdings": [
-          "USO",
-          "XLE",
           "XLV",
           "XBI",
-          "XLP",
-          "XLB"
+          "XLP"
         ],
         "next_offset": 0
       },
       {
-        "days_since_rebalance": 0,
+        "days_since_rebalance": 1,
         "holdings": [
-          "USO",
-          "XLE",
           "XLV",
           "XBI",
           "XLP",
-          "UUP",
-          "XLB",
-          "XLF"
+          "UUP"
         ],
         "next_offset": 0
       }
