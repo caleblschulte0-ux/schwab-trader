@@ -1,19 +1,19 @@
 {
   "account": {
     "cash": 1.85,
-    "equity": 911.02
+    "equity": 910.76
   },
   "equity": {
-    "cagr": -0.3235693061194441,
+    "cagr": -0.32440996994142024,
     "days": 87,
     "end": "2026-12-18",
-    "end_equity": 911.03,
+    "end_equity": 910.76,
     "max_drawdown": -0.1401799976623681,
     "n_points": 57,
-    "sharpe": -2.785073855341175,
+    "sharpe": -2.794587544399903,
     "start": "2026-09-22",
     "start_equity": 1000.0,
-    "total_return": -0.08897
+    "total_return": -0.08923999999999999
   },
   "equity_curve": [
     [
@@ -242,52 +242,52 @@
     ],
     [
       "2026-12-18",
-      911.03
+      910.76
     ]
   ],
   "mode": "sim",
   "positions": [
     {
-      "market_value": 791.47,
+      "market_value": 791.42,
       "qty": 8.642839,
       "symbol": "BIL",
-      "unrealized_plpc": 0.000482
+      "unrealized_plpc": 0.000427
     },
     {
-      "market_value": 29.05,
+      "market_value": 29.12,
       "qty": 0.954936,
       "symbol": "UUP",
-      "unrealized_plpc": 0.005583
+      "unrealized_plpc": 0.007897
     },
     {
-      "market_value": 5.71,
+      "market_value": 5.67,
       "qty": 0.059112,
       "symbol": "VNQ",
-      "unrealized_plpc": -0.000485
+      "unrealized_plpc": -0.006593
     },
     {
-      "market_value": 17.21,
+      "market_value": 17.12,
       "qty": 0.108079,
       "symbol": "XBI",
-      "unrealized_plpc": 0.035925
+      "unrealized_plpc": 0.030882
     },
     {
-      "market_value": 32.04,
+      "market_value": 31.97,
       "qty": 0.358665,
       "symbol": "XLP",
-      "unrealized_plpc": -0.01504
+      "unrealized_plpc": -0.017173
     },
     {
-      "market_value": 5.66,
+      "market_value": 5.62,
       "qty": 0.126828,
       "symbol": "XLRE",
-      "unrealized_plpc": -0.0005
+      "unrealized_plpc": -0.007334
     },
     {
-      "market_value": 28.04,
+      "market_value": 27.99,
       "qty": 0.157208,
       "symbol": "XLV",
-      "unrealized_plpc": 0.052627
+      "unrealized_plpc": 0.050679
     }
   ],
   "trades": {
@@ -299,5 +299,5 @@
     "total_pnl": -91.22,
     "win_rate": 0.2413793103448276
   },
-  "updated_utc": "2026-12-18T18:05:09Z"
+  "updated_utc": "2026-12-18T21:54:23Z"
 }
