@@ -1,23 +1,13 @@
 {
-  "market_risk": 1,
-  "market_reason": "Iran is escalating tanker attacks in the Gulf and oil is up about 3%. US bank stocks are in a sharp rout and the Fed is signaling more rate hikes. Equities are rallying strongly, so I see no market-wide shock.",
-  "market_evidence": [
-    34,
-    35,
-    118,
-    143,
-    18
-  ],
-  "market_headlines": [
-    "Oil prices up more than 3% as Middle East tanker attacks fan supply concerns - Reuters",
-    "Oil prices surge 3% as Iran escalates attacks on Middle East tankers - CNBC",
-    "Crude Oil Prices Rally As Attacks Against Tankers Continue in The Strait of Hormuz, Arabian Gulf - Moomoo"
-  ],
+  "market_risk": 0,
+  "market_reason": "",
+  "market_evidence": [],
+  "market_headlines": [],
   "vetoes": [],
-  "summary": "Tanker attacks in the Gulf and Iran's threats against US energy facilities are lifting oil, which helps XLE and USO but raises volatility. Bank stocks are under heavy pressure (XLF), but the news is not clearly new or crisis-grade, and tech is driving a broad rally.",
+  "summary": "News is dominated by a volatile but recovering equity market, Micron-driven AI jitters, hawkish Fed commentary, and oil near $90 on ongoing Middle East tanker attacks, none of which is a fresh crisis-grade shock. No headline points to a concrete new event directly hitting XLP, XLV, XBI, or UUP, so no action is warranted.",
   "dropped": [],
-  "date": "2026-12-17",
-  "generated_utc": "2026-12-17T18:22:36Z",
-  "n_headlines": 186,
+  "date": "2026-12-18",
+  "generated_utc": "2026-12-18T18:04:14Z",
+  "n_headlines": 163,
   "model": "claude-sonnet-5"
 }
