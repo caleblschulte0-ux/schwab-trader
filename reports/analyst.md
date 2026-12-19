@@ -1,41 +1,37 @@
-# Weekly analyst review (2026-12-12)
+# Weekly analyst review (as of 2026-12-18 data)
 
 ## Bottom line
-The bot is up to date on paper but is down **-8.3%** since the sim began on 2026-09-22 ($1,000 → about $917). It is mostly in T-bills right now, and the signal file looks stale. Check the run schedule (see Anomalies).
+The sim account is at **$910.76 (-8.9%)** since the 2026-09-22 start. The bot is currently about **87% in T-bills (BIL)** because the credit-stress signal is on. It is working as the rules describe, but live results are far below the backtest. One run-continuity gap needs a look (see Anomalies).
 
 ## What it holds and why
-- **About 78% is in BIL (T-bills), roughly $717.** The `guarded_growth` preset is running with its credit-stress flag on. HYG/IEF is below its 50-day average, so risk exposure is halved. Market breadth is only 38%, and the regime is not risk-off.
-- **The other ~22% is eight momentum ETFs.** Each is positive on 3-6-12-month momentum and above its 150-day average. They are inverse-volatility weighted at 1.5–3.8% each:
-  - XLP, XLB, XLV, XLF, XLE
-  - UUP, XBI, USO
-- **The core slice is empty (`core: null`).** None of SPY, QQQ or EFA passes its trend filter, so that half of the book is also in T-bills.
-- The last rebalance on 2026-12-03 dropped DBC, which broke its trend. It added XLP, UUP, XLB and XLF.
-- Several positions are under water: USO -16%, XLF -7%, XLE -7%, XLB -6%. XLV (+6%) and XBI (+2%) are the winners. These are small slices, so the dollar impact is small.
+- **Regime:** HYG/IEF is below its 50-day average, so the credit-stress rule is active and risk exposure is halved. Breadth is low (27.6% of the universe is eligible) and exposure is 13.1%. `risk_off` is false.
+- **Core (50% sleeve):** no core pick (`core: null`). That means none of SPY, QQQ or EFA is above its 150-day average, so that sleeve sits in BIL. This is the rule working as written.
+- **Rotation picks (tranche 4/5 rebalance on 12-18):** USO, UUP, VNQ, XBI, XLP, XLRE, XLV and XLY. Each is a small inverse-volatility weight (0.2% to 3.3%). These are defensive and real-asset names (staples, health care, REITs, dollar, biotech), which fits a market where equity indices are below trend.
+- **Actual holdings:** BIL $791 (86.9%), XLP $32, UUP $29, XLV $28, XBI $17, VNQ $5.67, XLRE $5.62, and $1.85 cash. Market values plus cash add up to the reported equity.
+- **News layer:** no overrides have ever fired, so there is nothing to score. It has had no effect on results.
 
-## Live vs backtest
-| | Live (11 weeks) | Backtest |
+## Live results vs backtest
+| | Live (3 months) | Backtest |
 |---|---|---|
-| Return | -8.3% (annualised -33%, not meaningful over 11 weeks) | +12.4% CAGR, 2026 YTD +12.8% |
+| Return | -8.9% (Sep -0.5%, Oct -4.1%, Nov -4.1%, Dec so far -0.5%) | 2026 **+12.6%** YTD; 12.4% CAGR |
 | Max drawdown | -14.0% | -22% worst in 18 years |
-| Losing months | 3 of 4 (the current month is +0.2%) | 41% of months lose |
+| Losing months | 4 of 4 | about 41% |
 
-- The drawdown is inside the backtested range, but the start has been bad. The kill switch at 40% below the high-water mark is far away.
-- **Almost all of the damage came from 2x funds in late Oct and early Nov.**
-  - QLD lost about $39 across its lots, including a single -$35 lot (-15%) sold on 2026-10-30.
-  - SSO lost about $23 in a round trip.
-  - Together that is more than 70% of the -$83 closed-trade loss.
-- Trend exits then rotated the book into T-bills, so it largely missed the rebound. That is the expected cost of a trend filter, not a code fault.
-- The 46 closed trades have a 26% win rate and a profit factor of 0.07. Most are small lots and the sample is tiny, so this says little about the strategy.
-- Execution cost is +5.0 bps per fill, which matches the backtest assumption.
-- The news layer has not fired yet, so there is no scorecard.
+- Four losing months in a row is unusual against a 41% historical losing-month rate. It is not impossible over a short sample.
+- The 3-month Sharpe (-2.79) and CAGR (-32%) are annualised from a very short window. Don't read anything into them.
+- The damage came in October and early November. The bot bought leveraged QLD and SSO and some tech and index ETFs in late September and October. It sold them in a sharp pullback, taking -15% on the main QLD lot and about -5% on the SSO lots.
+- The closed-trade stats are poor (58 trades, 24% win rate, -$91 realised, profit factor 0.07). Many of the 58 "trades" are tiny BIL lots, so the count is inflated.
+- The backtest's 2026 figure (+12.6%) and the live record (down over the same months) diverge a lot. Possible causes are timing (live started 9/22), whipsaw from the 10-day staggered tranches in a choppy market, and the credit-stress signal cutting exposure after the drop. Fill costs are not the cause: execution averaged 5.0 bps, which matches the backtest assumption.
+- The drawdown is -14% against a 40% kill-switch threshold (the table's figure for `guarded_growth`), so a halt is not close.
 
-## Anomalies and things to check
-1. **Stale signals.** `targets.json` is dated 2026-12-03, but today is 12-12. The equity curve has points through 12-09 and none for 12-01, 12-02, 12-10 or 12-11. Holdings were refreshed on 12-12. A strategy step is due every trading day, so either the runs stalled or the signal file is not being rewritten. Check the scheduler logs. Since the book is mostly BIL, the cost is low for now.
-2. **Equity mismatch.** The track record says $916.75 (as of 12-09). The ledger and holdings say $910.59 (12-12). That is a drop of about $6 from 12-09 to 12-12, which fits the weak USO, XLE and XLF positions. It is worth confirming it is a real move and not a data-source difference.
-3. **Holdings match targets.** BIL is 78.7% of equity against a 78.1% target. Every target ETF is held, and nothing is held that is not a target. The ETF weights differ only by price drift (for example XLV $35 vs about $31.5 targeted). No position is unmanaged.
-4. **Halted state.** Nothing here shows a halt. `targets.json` reports `rebalanced: true`, and the drawdown is nowhere near the kill switch. I did not read `signals/state.json`, so I could not confirm that `halted` is absent.
-5. **Tax note.** The report counts 22 possible wash sales, but its table lists 20 rows. That is only relevant in a taxable account.
-6. **Live gate.** The strategy rules require 20 clean paper runs before going live. The missing days above may matter for that count.
+## Anomalies and items to check
+1. **Stalled or missing runs.** The equity curve has no points for 2026-12-10, 12-11, 12-14 and 12-15 (it jumps from 12-09 to 12-16), so about four trading days are missing. Check the workflow logs for failed runs. The bot's one-step-per-day logic means missed days are skipped rather than caught up. This could also be a gap in the snapshot. The 12-18 run did complete.
+2. **Targets vs holdings mismatch.** Two target names are not held: **USO** (0.23%, about $2) and **XLY** (0.43%, about $3.90). They are probably below a minimum order size or buying power was short. Cash is only $1.85. The mismatch is cosmetic in dollars. Everything else is in line: the other targets are held at close to their weights, and BIL is 86.9% against a 86.9% target.
+3. **Halted state:** nothing here shows a halt (the bot traded on 12-18), but `signals/state.json` was not in the files reviewed, so this is not confirmed.
+4. **Possible wash sales:** 20 listed loss sales with repurchases within 30 days (the report header says 23). This only matters in a taxable account.
+5. **Documentation inconsistency:** STRATEGY.md says the kill switch is 30% in the base rules and 40% for `guarded_growth` in the table. STRATEGY.md also gives a 13.2% CAGR for `guarded_growth`, while the current backtest shows 12.4%. The 20-run paper gate for going live appears to be satisfied only if those runs were "clean". The missing days may matter for that count.
 
-## Verdict
-Nothing is broken in the holdings logic. The bot is defensively positioned, as the credit-stress and weak-breadth rules intend. The concerns are the apparently stalled daily runs since 12-03 and the early losses from the 2x funds. Fix the scheduling first, then keep watching the results.
+## Suggested actions
+- Confirm why 12-10 to 12-15 have no snapshots.
+- Keep watching. At about 4 months and -8.9%, this is inside the strategy's historical loss range, but it is the wrong direction against the backtest.
+- Don't go live with real money until the live record and the backtest are closer and the run gaps are explained.
