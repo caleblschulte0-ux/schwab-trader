@@ -8,8 +8,8 @@ Parameters chosen on **2008-01-01 → 2016-12-31** only (best Sharpe among 48 co
 
 | Parameter set | In-sample CAGR | In-sample Sharpe | **Out-of-sample CAGR** | **Out-of-sample Sharpe** | OOS Max DD | OOS SPY CAGR |
 |---|---:|---:|---:|---:|---:|---:|
-| Best in-sample: top 4, lookbacks [126, 252], rebalance 5d | +7.7% | 0.65 | +11.9% | 0.80 | -19.6% | +13.9% |
-| Shipped defaults: top 8, lookbacks [63, 126, 252], rebalance 10d | +6.2% | 0.57 | +11.5% | 0.86 | -18.0% | +13.9% |
+| Best in-sample: top 4, lookbacks [126, 252], rebalance 5d | +7.7% | 0.65 | +11.9% | 0.80 | -19.6% | +14.3% |
+| Shipped defaults: top 8, lookbacks [63, 126, 252], rebalance 10d | +6.2% | 0.57 | +11.5% | 0.86 | -18.0% | +14.3% |
 
 If the out-of-sample Sharpe collapsed relative to in-sample, the edge was fitted. A modest decay is normal; a similar number means the rules generalise.
 
@@ -46,17 +46,17 @@ Sharpe spread across start days: 0.72 – 0.74.
 
 | Percentile | 5-yr CAGR | Max drawdown |
 |---|---:|---:|
-| 5th (bad luck) | -0.2% | -30.8% |
-| 25th | +5.6% | -21.9% |
-| median | +9.3% | -17.7% |
-| 75th | +13.5% | -14.2% |
-| 95th (good luck) | +18.8% | -10.6% |
+| 5th (bad luck) | -0.2% | -30.6% |
+| 25th | +5.7% | -22.5% |
+| median | +8.8% | -17.9% |
+| 75th | +13.1% | -14.4% |
+| 95th (good luck) | +18.6% | -10.9% |
 
-Probability a 5-year stretch would trip a 20% kill switch: **36%** of paths; a 30% kill switch: **6%**. That is why the executor's default `MAX_DRAWDOWN_HALT` is 0.30: a halt at 20% would fire inside the strategy's normal drawdown range and sell the bottom. Probability of a negative 5-year CAGR: **5%**.
+Probability a 5-year stretch would trip a 20% kill switch: **38%** of paths; a 30% kill switch: **6%**. That is why the executor's default `MAX_DRAWDOWN_HALT` is 0.30: a halt at 20% would fire inside the strategy's normal drawdown range and sell the bottom. Probability of a negative 5-year CAGR: **5%**.
 
 ## 5. Rolling 3-year windows vs SPY
 
-Across 191 overlapping 3-year windows the strategy beat SPY buy-and-hold in **10%** of them. Median annualised gap -3.1%; worst -18.5%; best +7.7%.
+Across 192 overlapping 3-year windows the strategy beat SPY buy-and-hold in **10%** of them. Median annualised gap -3.1%; worst -18.5%; best +7.7%.
 
 This is the number to internalise: it will trail SPY in most straight-up 3-year stretches, and win by a lot in the stretches that include a bear market.
 
@@ -66,22 +66,22 @@ Everything below is implemented in `strategy.py`; the shipped default is the row
 
 | Variant | 2008→ CAGR / Sharpe / MaxDD | 2015→ CAGR / Sharpe / MaxDD | OOS 2017→ CAGR / Sharpe / MaxDD |
 |---|---|---|---|
-| ✅ Shipped defaults | +9.0% / 0.73 / -18% | +10.1% / 0.79 / -18% | +11.5% / 0.86 / -18% |
-| previous defaults (core 30%, top 6, 200-day) | +9.3% / 0.73 / -20% | +9.4% / 0.72 / -18% | +11.3% / 0.81 / -18% |
+| ✅ Shipped defaults | +9.0% / 0.73 / -18% | +10.0% / 0.79 / -18% | +11.5% / 0.86 / -18% |
+| previous defaults (core 30%, top 6, 200-day) | +9.3% / 0.73 / -20% | +9.4% / 0.72 / -18% | +11.3% / 0.82 / -18% |
 | no core sleeve (100% rotation) | +7.8% / 0.68 / -14% | +7.7% / 0.68 / -15% | +9.5% / 0.79 / -15% |
-| fixed SPY core instead of adaptive | +8.1% / 0.75 / -17% | +8.0% / 0.74 / -16% | +9.7% / 0.86 / -16% |
+| fixed SPY core instead of adaptive | +8.1% / 0.75 / -17% | +7.9% / 0.74 / -16% | +9.7% / 0.86 / -16% |
 | 'growth' preset: fixed QQQ core | +10.6% / 0.85 / -18% | +11.6% / 0.90 / -18% | +13.7% / 1.01 / -18% |
 | 'aggressive' preset: 50% in 2x SPY/QQQ (SSO/QLD), trend-timed | +14.3% / 0.77 / -28% | +15.4% / 0.80 / -28% | +17.4% / 0.86 / -28% |
 | aggressive + 15% vol cap (rejected) | +9.6% / 0.73 / -23% | +9.7% / 0.72 / -23% | +10.8% / 0.77 / -23% |
 | single rebalance tranche (no stagger) | +8.7% / 0.71 / -18% | +9.5% / 0.75 / -19% | +11.7% / 0.87 / -17% |
-| no cluster cap | +9.0% / 0.73 / -18% | +10.1% / 0.79 / -18% | +11.5% / 0.86 / -18% |
+| no cluster cap | +9.0% / 0.73 / -18% | +10.0% / 0.79 / -18% | +11.5% / 0.86 / -18% |
 | top 5 / weekly (previous defaults) | +9.6% / 0.74 / -19% | +10.6% / 0.78 / -18% | +12.1% / 0.85 / -18% |
 | defensive asset by momentum (TLT/IEF/GLD) | +9.6% / 0.71 / -26% | +10.7% / 0.79 / -26% | +12.7% / 0.88 / -26% |
-| breadth regime switch (<40% → all defensive) | +8.5% / 0.72 / -20% | +9.8% / 0.80 / -15% | +11.0% / 0.85 / -15% |
+| breadth regime switch (<40% → all defensive) | +8.4% / 0.72 / -20% | +9.8% / 0.80 / -15% | +10.9% / 0.85 / -15% |
 | portfolio vol target 12% | +7.5% / 0.72 / -16% | +7.7% / 0.72 / -16% | +8.7% / 0.78 / -16% |
 | daily rebalance + hysteresis | +9.0% / 0.73 / -19% | +10.1% / 0.79 / -17% | +11.6% / 0.86 / -17% |
 | + mean-reversion sleeve 25% | +8.5% / 0.69 / -18% | +9.6% / 0.75 / -18% | +11.1% / 0.83 / -18% |
-| include 1-month lookback | +9.0% / 0.73 / -18% | +9.5% / 0.75 / -18% | +11.0% / 0.82 / -18% |
-| equal weights instead of inverse-vol | +9.6% / 0.75 / -19% | +10.5% / 0.79 / -20% | +12.0% / 0.85 / -20% |
+| include 1-month lookback | +9.0% / 0.73 / -18% | +9.5% / 0.75 / -18% | +10.9% / 0.82 / -18% |
+| equal weights instead of inverse-vol | +9.6% / 0.75 / -19% | +10.5% / 0.79 / -20% | +11.9% / 0.85 / -20% |
 
 _Past performance is not a promise of future results._
