@@ -1,13 +1,22 @@
 {
-  "market_risk": 0,
-  "market_reason": "",
-  "market_evidence": [],
-  "market_headlines": [],
+  "market_risk": 1,
+  "market_reason": "New China chip export restrictions and escalating tanker attacks in the Persian Gulf (oil up about 3%) are weighing on stocks, but neither is a crisis-grade, market-wide shock so far.",
+  "market_evidence": [
+    1,
+    2,
+    37,
+    43
+  ],
+  "market_headlines": [
+    "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street - Nasdaq",
+    "Wall St retreats on chip-export curbs, Nvidia extends losses on S&P move - Reuters",
+    "Oil prices jump 3% on escalating Middle East attacks - Reuters"
+  ],
   "vetoes": [],
-  "summary": "Stocks rose again, the 10-year yield is back above 5% with rate-hike expectations building, and oil is firm on Middle East shipping attacks, but none of this is a fresh crisis-grade shock. No portfolio ETF has new, concrete, fund-specific or sector-wide news that warrants a veto.",
+  "summary": "Today's main stresses are in semiconductors and oil, and the portfolio, mostly T-bills with small defensive positions, has little direct exposure to the chip curbs. Nothing in the headlines shows material, fund-specific news that justifies vetoing any holding.",
   "dropped": [],
-  "date": "2026-12-21",
-  "generated_utc": "2026-12-21T21:38:37Z",
-  "n_headlines": 187,
+  "date": "2026-12-22",
+  "generated_utc": "2026-12-22T19:53:52Z",
+  "n_headlines": 179,
   "model": "claude-sonnet-5"
 }
