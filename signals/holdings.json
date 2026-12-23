@@ -1,7 +1,7 @@
 {
   "buying_power": 8.49,
   "cash": 8.49,
-  "equity": 907.41,
+  "equity": 907.5,
   "mode": "sim",
   "positions": [
     {
@@ -16,64 +16,64 @@
     },
     {
       "avg_entry": 30.1436,
-      "last": 29.755,
+      "last": 29.75,
       "managed": true,
-      "market_value": 36.59,
+      "market_value": 36.58,
       "qty": 1.229711,
       "symbol": "UUP",
-      "unrealized_pct": -1.29,
+      "unrealized_pct": -1.31,
       "unrealized_pl": -0.48
     },
     {
       "avg_entry": 96.7053,
-      "last": 96.745,
+      "last": 96.93,
       "managed": true,
-      "market_value": 12.76,
+      "market_value": 12.78,
       "qty": 0.131844,
       "symbol": "VNQ",
-      "unrealized_pct": 0.04,
-      "unrealized_pl": 0.01
+      "unrealized_pct": 0.23,
+      "unrealized_pl": 0.03
     },
     {
       "avg_entry": 153.6839,
-      "last": 156.98,
+      "last": 157.14,
       "managed": true,
-      "market_value": 16.97,
+      "market_value": 16.98,
       "qty": 0.108079,
       "symbol": "XBI",
-      "unrealized_pct": 2.14,
-      "unrealized_pl": 0.36
+      "unrealized_pct": 2.25,
+      "unrealized_pl": 0.37
     },
     {
       "avg_entry": 90.6976,
-      "last": 88.28,
+      "last": 88.37,
       "managed": true,
-      "market_value": 31.66,
+      "market_value": 31.7,
       "qty": 0.358665,
       "symbol": "XLP",
-      "unrealized_pct": -2.67,
-      "unrealized_pl": -0.87
+      "unrealized_pct": -2.57,
+      "unrealized_pl": -0.83
     },
     {
       "avg_entry": 44.6079,
-      "last": 44.57,
+      "last": 44.64,
       "managed": true,
-      "market_value": 12.71,
+      "market_value": 12.73,
       "qty": 0.285152,
       "symbol": "XLRE",
-      "unrealized_pct": -0.08,
-      "unrealized_pl": -0.01
+      "unrealized_pct": 0.07,
+      "unrealized_pl": 0.01
     },
     {
       "avg_entry": 169.4523,
-      "last": 179.725,
+      "last": 179.76,
       "managed": true,
-      "market_value": 28.25,
+      "market_value": 28.26,
       "qty": 0.157208,
       "symbol": "XLV",
-      "unrealized_pct": 6.06,
-      "unrealized_pl": 1.61
+      "unrealized_pct": 6.08,
+      "unrealized_pl": 1.62
     }
   ],
-  "updated_utc": "2026-12-23T19:33:50Z"
+  "updated_utc": "2026-12-23T23:50:43Z"
 }
