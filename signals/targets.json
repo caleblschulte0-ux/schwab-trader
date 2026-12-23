@@ -1,6 +1,6 @@
 {
-  "capital": 906.78,
-  "date": "2026-12-22",
+  "capital": 907.43,
+  "date": "2026-12-23",
   "mean_reversion": [],
   "mode": "SIM",
   "momentum": [
@@ -8,36 +8,39 @@
     "UUP",
     "VNQ",
     "XBI",
+    "XLE",
     "XLP",
     "XLRE",
     "XLV",
     "XLY"
   ],
   "notes": [
+    "tranche 3/5 momentum rebalance: +['USO', 'XLE', 'XLRE', 'VNQ', 'UUP'] --",
     "credit stress (HYG/IEF below 50d avg): risk exposure x0.50",
-    "defensive 87% -> ['BIL']"
+    "defensive 84% -> ['BIL']"
   ],
   "preset": "guarded_growth",
-  "rebalanced": false,
+  "rebalanced": true,
   "regime": {
-    "breadth": 0.345,
+    "breadth": 0.379,
     "core": null,
     "credit_stress": true,
     "defensive": [
       "BIL"
     ],
-    "exposure": 0.131,
+    "exposure": 0.163,
     "risk_off": false
   },
   "weights": {
-    "BIL": 0.86875,
-    "USO": 0.002571,
-    "UUP": 0.026094,
-    "VNQ": 0.007044,
-    "XBI": 0.017672,
-    "XLP": 0.034102,
-    "XLRE": 0.007024,
-    "XLV": 0.032003,
-    "XLY": 0.004735
+    "BIL": 0.8375,
+    "USO": 0.005266,
+    "UUP": 0.040327,
+    "VNQ": 0.014072,
+    "XBI": 0.016937,
+    "XLE": 0.004131,
+    "XLP": 0.032477,
+    "XLRE": 0.014013,
+    "XLV": 0.03052,
+    "XLY": 0.004751
   }
 }

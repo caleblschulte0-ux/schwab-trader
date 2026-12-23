@@ -1,22 +1,19 @@
 {
   "market_risk": 1,
-  "market_reason": "New China chip export restrictions and escalating tanker attacks in the Persian Gulf (oil up about 3%) are weighing on stocks, but neither is a crisis-grade, market-wide shock so far.",
+  "market_reason": "Reports that Canadian bank branches are running short of cash after a warning about AI-linked cyberattacks are fresh and worth watching, but the headlines show no bank failure or spread to US markets.",
   "market_evidence": [
-    1,
-    2,
-    37,
-    43
+    83,
+    86
   ],
   "market_headlines": [
-    "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street - Nasdaq",
-    "Wall St retreats on chip-export curbs, Nvidia extends losses on S&P move - Reuters",
-    "Oil prices jump 3% on escalating Middle East attacks - Reuters"
+    "Canadian Banks Run Short of Cash After Cyberattack Warning - Gizmodo",
+    "Canadian bank branches run short of cash after warning over AI-linked cyberattacks - Arageek"
   ],
   "vetoes": [],
-  "summary": "Today's main stresses are in semiconductors and oil, and the portfolio, mostly T-bills with small defensive positions, has little direct exposure to the chip curbs. Nothing in the headlines shows material, fund-specific news that justifies vetoing any holding.",
+  "summary": "Hot PCE inflation (3.8%), a 10-year yield above 5% and expected rate hikes matter for VNQ, XLRE and XBI, but stocks are steady and this looks largely priced, while oil is falling as Iran strike fears ease. No portfolio ETF has concrete, new, fund-specific news that justifies a veto.",
   "dropped": [],
-  "date": "2026-12-22",
-  "generated_utc": "2026-12-22T19:53:52Z",
-  "n_headlines": 179,
+  "date": "2026-12-23",
+  "generated_utc": "2026-12-23T19:33:37Z",
+  "n_headlines": 183,
   "model": "claude-sonnet-5"
 }

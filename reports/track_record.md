@@ -1,12 +1,12 @@
 # Track Record (sim)
 
-_Updated 2026-12-23T00:26:50Z · source: Alpaca account history_
+_Updated 2026-12-23T19:34:32Z · source: Alpaca account history_
 
 ## Equity
 
 | Since | Start | Now | Total | CAGR | Sharpe | Max DD |
 |---|---:|---:|---:|---:|---:|---:|
-| 2026-09-22 | $1,000.00 | $906.82 | -9.32% | -32.5% | -2.88 | -14.0% |
+| 2026-09-22 | $1,000.00 | $907.41 | -9.26% | -32.0% | -2.83 | -14.0% |
 
 ### Monthly returns
 
@@ -15,15 +15,14 @@ _Updated 2026-12-23T00:26:50Z · source: Alpaca account history_
 | 2026-09 | -0.50% | $994.97 |
 | 2026-10 | -4.12% | $954.00 |
 | 2026-11 | -4.08% | $915.12 |
-| 2026-12 | -0.91% | $906.82 |
+| 2026-12 | -0.84% | $907.41 |
 
 ## Closed trades (FIFO round-trips from broker fills)
 
-**58 trades · win rate 24% · total -91.22 · expectancy -1.57/trade · avg win +0.47 · avg loss -2.22 · profit factor 0.07**
+**59 trades · win rate 24% · total -91.33 · expectancy -1.55/trade · avg win +0.47 · avg loss -2.18 · profit factor 0.07**
 
 | Symbol | Qty | Entry | Exit | P&L | % | Opened | Closed |
 |---|---:|---:|---:|---:|---:|---|---|
-| BIL | 0.2599 | 91.57 | 91.56 | -0.00 | -0.01% | 2026-10-14 | 2026-10-22 |
 | BIL | 0.157047 | 91.57 | 91.60 | +0.01 | +0.04% | 2026-10-14 | 2026-10-26 |
 | XLK | 0.026966 | 194.32 | 186.72 | -0.20 | -3.91% | 2026-09-24 | 2026-10-26 |
 | QLD | 0.080555 | 95.77 | 90.03 | -0.46 | -5.99% | 2026-09-24 | 2026-10-27 |
@@ -63,19 +62,19 @@ _Updated 2026-12-23T00:26:50Z · source: Alpaca account history_
 | UUP | 0.18092 | 30.02 | 30.37 | +0.06 | +1.15% | 2026-12-03 | 2026-12-17 |
 | BIL | 0.243606 | 91.57 | 91.53 | -0.01 | -0.04% | 2026-10-14 | 2026-12-18 |
 | XLV | 0.037822 | 169.77 | 178.29 | +0.32 | +5.02% | 2026-09-24 | 2026-12-18 |
+| BIL | 0.316998 | 91.57 | 91.23 | -0.11 | -0.36% | 2026-10-14 | 2026-12-23 |
 
 
 ## Execution quality
 
-92 fills, $4,739 traded · **average cost +5.0 bps** vs the decision price (the backtest assumes 5 bps) · worst +5.0 bps (QLD 2026-10-30).
+96 fills, $4,790 traded · **average cost +5.0 bps** vs the decision price (the backtest assumes 5 bps) · worst +5.0 bps (QLD 2026-10-30).
 
 ## Tax: possible wash sales
 
-23 loss sale(s) with a repurchase of the same ETF within 30 days. In a taxable account the loss is deferred, not lost (added to the new lot's basis). Irrelevant in an IRA.
+24 loss sale(s) with a repurchase of the same ETF within 30 days. In a taxable account the loss is deferred, not lost (added to the new lot's basis). Irrelevant in an IRA.
 
 | ETF | Loss sold | Loss | Rebought |
 |---|---|---:|---|
-| QLD | 2026-10-21 | -0.31 | 2026-10-08 |
 | QLD | 2026-10-27 | -0.46 | 2026-10-08 |
 | QLD | 2026-10-30 | -35.42 | 2026-10-08 |
 | QLD | 2026-10-30 | -1.44 | 2026-10-16 |
@@ -95,6 +94,7 @@ _Updated 2026-12-23T00:26:50Z · source: Alpaca account history_
 | BIL | 2026-11-10 | -0.31 | 2026-10-16 |
 | BIL | 2026-11-11 | -0.02 | 2026-10-16 |
 | BIL | 2026-12-18 | -0.01 | 2026-12-03 |
+| BIL | 2026-12-23 | -0.11 | 2026-12-03 |
 
 Holding periods: median 20 days; 0% of closed lots were long-term (>1 year). Most gains from a rotation strategy are short-term; a tax-advantaged account (IRA) avoids that drag entirely.
 
