@@ -1054,5 +1054,104 @@
     "qty": 0.072732,
     "side": "buy",
     "symbol": "VNQ"
+  },
+  {
+    "cost_bps": 5.0,
+    "date": "2026-12-24",
+    "decision_price": 91.32,
+    "fill_price": 91.2743,
+    "mode": "sim",
+    "notional": 124.22,
+    "qty": 1.360905,
+    "side": "sell",
+    "symbol": "BIL"
+  },
+  {
+    "cost_bps": 4.99,
+    "date": "2026-12-24",
+    "decision_price": 29.68,
+    "fill_price": 29.6948,
+    "mode": "sim",
+    "notional": 32.8,
+    "qty": 1.104569,
+    "side": "buy",
+    "symbol": "UUP"
+  },
+  {
+    "cost_bps": 5.0,
+    "date": "2026-12-24",
+    "decision_price": 89.01,
+    "fill_price": 89.0545,
+    "mode": "sim",
+    "notional": 25.78,
+    "qty": 0.289486,
+    "side": "buy",
+    "symbol": "XLP"
+  },
+  {
+    "cost_bps": 5.0,
+    "date": "2026-12-24",
+    "decision_price": 181.48,
+    "fill_price": 181.5707,
+    "mode": "sim",
+    "notional": 25.27,
+    "qty": 0.139174,
+    "side": "buy",
+    "symbol": "XLV"
+  },
+  {
+    "cost_bps": 5.0,
+    "date": "2026-12-24",
+    "decision_price": 157.14,
+    "fill_price": 157.2186,
+    "mode": "sim",
+    "notional": 12.75,
+    "qty": 0.081097,
+    "side": "buy",
+    "symbol": "XBI"
+  },
+  {
+    "cost_bps": 5.0,
+    "date": "2026-12-24",
+    "decision_price": 45.17,
+    "fill_price": 45.1926,
+    "mode": "sim",
+    "notional": 10.64,
+    "qty": 0.235437,
+    "side": "buy",
+    "symbol": "XLRE"
+  },
+  {
+    "cost_bps": 5.0,
+    "date": "2026-12-24",
+    "decision_price": 98.04,
+    "fill_price": 98.089,
+    "mode": "sim",
+    "notional": 10.64,
+    "qty": 0.108473,
+    "side": "buy",
+    "symbol": "VNQ"
+  },
+  {
+    "cost_bps": 5.0,
+    "date": "2026-12-24",
+    "decision_price": 119.01,
+    "fill_price": 119.0695,
+    "mode": "sim",
+    "notional": 7.96,
+    "qty": 0.066852,
+    "side": "buy",
+    "symbol": "XLY"
+  },
+  {
+    "cost_bps": 4.99,
+    "date": "2026-12-24",
+    "decision_price": 62.08,
+    "fill_price": 62.111,
+    "mode": "sim",
+    "notional": 6.59,
+    "qty": 0.1061,
+    "side": "buy",
+    "symbol": "XLE"
   }
 ]

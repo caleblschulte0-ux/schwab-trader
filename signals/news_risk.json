@@ -1,19 +1,13 @@
 {
-  "market_risk": 1,
-  "market_reason": "Reports that Canadian bank branches are running short of cash after a warning about AI-linked cyberattacks are fresh and worth watching, but the headlines show no bank failure or spread to US markets.",
-  "market_evidence": [
-    83,
-    86
-  ],
-  "market_headlines": [
-    "Canadian Banks Run Short of Cash After Cyberattack Warning - Gizmodo",
-    "Canadian bank branches run short of cash after warning over AI-linked cyberattacks - Arageek"
-  ],
+  "market_risk": 0,
+  "market_reason": "",
+  "market_evidence": [],
+  "market_headlines": [],
   "vetoes": [],
-  "summary": "Hot PCE inflation (3.8%), a 10-year yield above 5% and expected rate hikes matter for VNQ, XLRE and XBI, but stocks are steady and this looks largely priced, while oil is falling as Iran strike fears ease. No portfolio ETF has concrete, new, fund-specific news that justifies a veto.",
+  "summary": "No fresh, material shock for this portfolio: stocks rose in a holiday-shortened session on the US-China trade truce extension, and oil eased as Middle East supply concerns faded. The South Pars attack headline (114) conflicts with the rest of today's oil coverage and looks like old or recirculated news, while Fed criticism and sticky inflation are already widely known.",
   "dropped": [],
-  "date": "2026-12-23",
-  "generated_utc": "2026-12-23T19:33:37Z",
-  "n_headlines": 183,
+  "date": "2026-12-24",
+  "generated_utc": "2026-12-24T19:29:33Z",
+  "n_headlines": 184,
   "model": "claude-sonnet-5"
 }
