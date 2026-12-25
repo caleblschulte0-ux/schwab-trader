@@ -1,6 +1,6 @@
 # Ledger (sim)
 
-_Updated 2026-12-25T19:17:50Z_
+_Updated 2026-12-25T19:23:15Z_
 
 **Equity $908.42 · cash $0.27**
 
