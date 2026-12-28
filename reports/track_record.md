@@ -1,12 +1,12 @@
 # Track Record (sim)
 
-_Updated 2026-12-25T23:33:25Z · source: Alpaca account history_
+_Updated 2026-12-28T23:20:28Z · source: Alpaca account history_
 
 ## Equity
 
 | Since | Start | Now | Total | CAGR | Sharpe | Max DD |
 |---|---:|---:|---:|---:|---:|---:|
-| 2026-09-22 | $1,000.00 | $908.42 | -9.16% | -31.4% | -2.77 | -14.0% |
+| 2026-09-22 | $1,000.00 | $908.59 | -9.14% | -30.3% | -2.74 | -14.0% |
 
 ### Monthly returns
 
@@ -15,7 +15,7 @@ _Updated 2026-12-25T23:33:25Z · source: Alpaca account history_
 | 2026-09 | -0.50% | $994.97 |
 | 2026-10 | -4.12% | $954.00 |
 | 2026-11 | -4.08% | $915.12 |
-| 2026-12 | -0.73% | $908.42 |
+| 2026-12 | -0.71% | $908.59 |
 
 ## Closed trades (FIFO round-trips from broker fills)
 

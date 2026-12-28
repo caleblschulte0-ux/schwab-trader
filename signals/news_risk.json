@@ -1,13 +1,22 @@
 {
-  "market_risk": 0,
-  "market_reason": "",
-  "market_evidence": [],
-  "market_headlines": [],
+  "market_risk": 1,
+  "market_reason": "US airstrikes on Cuba and new AI chip export curbs pressured stocks, but the reaction looks contained, with oil falling and no crisis-grade market stress.",
+  "market_evidence": [
+    8,
+    4,
+    11,
+    36
+  ],
+  "market_headlines": [
+    "Wall Street ends lower as Cuba attack dampens risk appetite - Reuters",
+    "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
+    "Stocks under pressure from strikes on Cuba, US chip export ban - Yahoo Finance"
+  ],
   "vetoes": [],
-  "summary": "Holiday-thinned news shows no fresh, material shock; Fed rate-hike expectations, a firm dollar and weak real estate and homebuilder sentiment are ongoing themes that are likely already priced. No portfolio ETF has a concrete new exposure that warrants a veto.",
+  "summary": "The Cuba strike and chip curbs weighed mainly on tech, which is not a listed holding, while consumer staples reportedly gained and the dollar rose. Nothing in today's news shows material new direct harm to any ETF in this mostly T-bill portfolio, so no vetoes.",
   "dropped": [],
-  "date": "2026-12-25",
-  "generated_utc": "2026-12-25T19:16:53Z",
-  "n_headlines": 181,
+  "date": "2026-12-28",
+  "generated_utc": "2026-12-28T23:19:41Z",
+  "n_headlines": 189,
   "model": "claude-sonnet-5"
 }
