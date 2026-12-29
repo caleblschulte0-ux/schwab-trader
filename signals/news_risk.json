@@ -1,22 +1,23 @@
 {
   "market_risk": 1,
-  "market_reason": "US airstrikes on Cuba and new AI chip export curbs pressured stocks, but the reaction looks contained, with oil falling and no crisis-grade market stress.",
+  "market_reason": "US airstrikes on Cuba and renewed Hormuz tanker attacks raise geopolitical risk alongside a 10-year yield above 5%, but markets are reacting in an orderly way and no crisis-grade shock is evident.",
   "market_evidence": [
-    8,
-    4,
-    11,
-    36
+    48,
+    26,
+    34,
+    25,
+    24
   ],
   "market_headlines": [
-    "Wall Street ends lower as Cuba attack dampens risk appetite - Reuters",
-    "World stocks under pressure, dollar gains after US strike on Cuba - Reuters",
-    "Stocks under pressure from strikes on Cuba, US chip export ban - Yahoo Finance"
+    "Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession? - MarketWatch",
+    "Gold Edges Higher as Traders Look Beyond US Airstrikes on Cuba - Bloomberg.com",
+    "Oil prices dip despite Gulf tanker attacks - Reuters"
   ],
   "vetoes": [],
-  "summary": "The Cuba strike and chip curbs weighed mainly on tech, which is not a listed holding, while consumer staples reportedly gained and the dollar rose. Nothing in today's news shows material new direct harm to any ETF in this mostly T-bill portfolio, so no vetoes.",
+  "summary": "Stocks are slipping modestly on AI worries and rising yields ahead of the Fed minutes, while the Cuba strikes and Gulf tanker attacks have so far been absorbed calmly. No headline shows new, material, fund-specific or sector-wide news that warrants vetoing any holding in this cash-heavy portfolio.",
   "dropped": [],
-  "date": "2026-12-28",
-  "generated_utc": "2026-12-28T23:19:41Z",
-  "n_headlines": 189,
+  "date": "2026-12-29",
+  "generated_utc": "2026-12-29T20:44:55Z",
+  "n_headlines": 178,
   "model": "claude-sonnet-5"
 }

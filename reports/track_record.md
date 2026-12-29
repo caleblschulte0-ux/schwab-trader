@@ -1,12 +1,12 @@
 # Track Record (sim)
 
-_Updated 2026-12-28T23:20:28Z · source: Alpaca account history_
+_Updated 2026-12-29T20:45:51Z · source: Alpaca account history_
 
 ## Equity
 
 | Since | Start | Now | Total | CAGR | Sharpe | Max DD |
 |---|---:|---:|---:|---:|---:|---:|
-| 2026-09-22 | $1,000.00 | $908.59 | -9.14% | -30.3% | -2.74 | -14.0% |
+| 2026-09-22 | $1,000.00 | $908.53 | -9.15% | -30.0% | -2.72 | -14.0% |
 
 ### Monthly returns
 
@@ -15,17 +15,14 @@ _Updated 2026-12-28T23:20:28Z · source: Alpaca account history_
 | 2026-09 | -0.50% | $994.97 |
 | 2026-10 | -4.12% | $954.00 |
 | 2026-11 | -4.08% | $915.12 |
-| 2026-12 | -0.71% | $908.59 |
+| 2026-12 | -0.72% | $908.53 |
 
 ## Closed trades (FIFO round-trips from broker fills)
 
-**60 trades · win rate 23% · total -91.73 · expectancy -1.53/trade · avg win +0.47 · avg loss -2.14 · profit factor 0.07**
+**63 trades · win rate 22% · total -91.95 · expectancy -1.46/trade · avg win +0.47 · avg loss -2.01 · profit factor 0.07**
 
 | Symbol | Qty | Entry | Exit | P&L | % | Opened | Closed |
 |---|---:|---:|---:|---:|---:|---|---|
-| XLK | 0.026966 | 194.32 | 186.72 | -0.20 | -3.91% | 2026-09-24 | 2026-10-26 |
-| QLD | 0.080555 | 95.77 | 90.03 | -0.46 | -5.99% | 2026-09-24 | 2026-10-27 |
-| BIL | 0.084614 | 91.57 | 91.62 | +0.00 | +0.06% | 2026-10-14 | 2026-10-28 |
 | QLD | 2.41053 | 95.77 | 81.08 | -35.42 | -15.34% | 2026-09-24 | 2026-10-30 |
 | QLD | 0.089923 | 97.08 | 81.08 | -1.44 | -16.48% | 2026-10-08 | 2026-10-30 |
 | QLD | 0.09094 | 88.19 | 81.08 | -0.65 | -8.06% | 2026-10-16 | 2026-10-30 |
@@ -63,21 +60,21 @@ _Updated 2026-12-28T23:20:28Z · source: Alpaca account history_
 | XLV | 0.037822 | 169.77 | 178.29 | +0.32 | +5.02% | 2026-09-24 | 2026-12-18 |
 | BIL | 0.316998 | 91.57 | 91.23 | -0.11 | -0.36% | 2026-10-14 | 2026-12-23 |
 | BIL | 1.36091 | 91.57 | 91.27 | -0.40 | -0.32% | 2026-10-14 | 2026-12-24 |
+| BIL | 0.05777 | 91.57 | 91.30 | -0.02 | -0.29% | 2026-10-14 | 2026-12-29 |
+| BIL | 0.39445 | 91.60 | 91.30 | -0.12 | -0.32% | 2026-10-16 | 2026-12-29 |
+| BIL | 0.171257 | 91.75 | 91.30 | -0.08 | -0.49% | 2026-10-30 | 2026-12-29 |
 
 
 ## Execution quality
 
-105 fills, $5,047 traded · **average cost +5.0 bps** vs the decision price (the backtest assumes 5 bps) · worst +5.0 bps (QLD 2026-10-30).
+110 fills, $5,161 traded · **average cost +5.0 bps** vs the decision price (the backtest assumes 5 bps) · worst +5.0 bps (QLD 2026-10-30).
 
 ## Tax: possible wash sales
 
-26 loss sale(s) with a repurchase of the same ETF within 30 days. In a taxable account the loss is deferred, not lost (added to the new lot's basis). Irrelevant in an IRA.
+29 loss sale(s) with a repurchase of the same ETF within 30 days. In a taxable account the loss is deferred, not lost (added to the new lot's basis). Irrelevant in an IRA.
 
 | ETF | Loss sold | Loss | Rebought |
 |---|---|---:|---|
-| QLD | 2026-10-30 | -1.44 | 2026-10-16 |
-| QLD | 2026-10-30 | -0.65 | 2026-10-08 |
-| QLD | 2026-10-30 | -0.66 | 2026-10-08 |
 | EWJ | 2026-10-30 | -0.52 | 2026-10-26 |
 | EWJ | 2026-10-30 | -0.37 | 2026-10-20 |
 | QQQ | 2026-10-30 | -0.40 | 2026-10-16 |
@@ -95,8 +92,11 @@ _Updated 2026-12-28T23:20:28Z · source: Alpaca account history_
 | BIL | 2026-12-18 | -0.01 | 2026-12-03 |
 | BIL | 2026-12-23 | -0.11 | 2026-12-03 |
 | BIL | 2026-12-24 | -0.40 | 2026-12-03 |
+| BIL | 2026-12-29 | -0.02 | 2026-12-03 |
+| BIL | 2026-12-29 | -0.12 | 2026-12-03 |
+| BIL | 2026-12-29 | -0.08 | 2026-12-03 |
 
-Holding periods: median 21 days; 0% of closed lots were long-term (>1 year). Most gains from a rotation strategy are short-term; a tax-advantaged account (IRA) avoids that drag entirely.
+Holding periods: median 22 days; 0% of closed lots were long-term (>1 year). Most gains from a rotation strategy are short-term; a tax-advantaged account (IRA) avoids that drag entirely.
 
 ## News layer scorecard
 
