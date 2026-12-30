@@ -1,7 +1,7 @@
 {
   "account": {
     "cash": 0.12,
-    "equity": 908.48
+    "equity": 908.6
   },
   "equity": {
     "cagr": -0.3004237690117696,
@@ -272,64 +272,64 @@
   "mode": "sim",
   "positions": [
     {
-      "market_value": 579.25,
+      "market_value": 579.23,
       "qty": 6.341459,
       "symbol": "BIL",
-      "unrealized_plpc": -0.002055
+      "unrealized_plpc": -0.002085
     },
     {
-      "market_value": 92.44,
+      "market_value": 92.04,
       "qty": 3.090586,
       "symbol": "UUP",
-      "unrealized_plpc": -0.000737
+      "unrealized_plpc": -0.005083
     },
     {
-      "market_value": 35.3,
+      "market_value": 35.55,
       "qty": 0.362457,
       "symbol": "VNQ",
-      "unrealized_plpc": 0.000224
+      "unrealized_plpc": 0.007363
     },
     {
-      "market_value": 29.26,
+      "market_value": 29.38,
       "qty": 0.189176,
       "symbol": "XBI",
-      "unrealized_plpc": -0.00341
+      "unrealized_plpc": 0.00065
     },
     {
-      "market_value": 6.7,
+      "market_value": 6.61,
       "qty": 0.1061,
       "symbol": "XLE",
-      "unrealized_plpc": 0.016003
+      "unrealized_plpc": 0.003042
     },
     {
-      "market_value": 57.76,
+      "market_value": 57.87,
       "qty": 0.64815,
       "symbol": "XLP",
-      "unrealized_plpc": -0.009378
+      "unrealized_plpc": -0.007489
     },
     {
-      "market_value": 33.78,
+      "market_value": 34.02,
       "qty": 0.752932,
       "symbol": "XLRE",
-      "unrealized_plpc": -0.000287
+      "unrealized_plpc": 0.006732
     },
     {
       "market_value": 12.11,
       "qty": 0.277645,
       "symbol": "XLU",
-      "unrealized_plpc": -0.000271
+      "unrealized_plpc": 0.000303
     },
     {
-      "market_value": 53.86,
+      "market_value": 53.75,
       "qty": 0.296382,
       "symbol": "XLV",
-      "unrealized_plpc": 0.037553
+      "unrealized_plpc": 0.035441
     },
     {
-      "market_value": 7.91,
+      "market_value": 7.92,
       "qty": 0.066852,
       "symbol": "XLY",
-      "unrealized_plpc": -0.005686
+      "unrealized_plpc": -0.004699
     }
   ],
   "trades": {
@@ -341,5 +341,5 @@
     "total_pnl": -91.95,
     "win_rate": 0.2222222222222222
   },
-  "updated_utc": "2026-12-29T20:45:51Z"
+  "updated_utc": "2026-12-30T01:39:34Z"
 }
