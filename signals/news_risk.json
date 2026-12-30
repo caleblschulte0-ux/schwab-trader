@@ -1,23 +1,23 @@
 {
   "market_risk": 1,
-  "market_reason": "US airstrikes on Cuba and renewed Hormuz tanker attacks raise geopolitical risk alongside a 10-year yield above 5%, but markets are reacting in an orderly way and no crisis-grade shock is evident.",
+  "market_reason": "Hawkish Fed minutes signalling possible larger hikes, a 10-year yield above 5%, and ongoing Cuba and Hormuz tensions make conditions elevated, but no acute market-wide shock is evident in these headlines.",
   "market_evidence": [
-    48,
-    26,
-    34,
+    12,
+    13,
     25,
-    24
+    38,
+    91
   ],
   "market_headlines": [
-    "Wall Street took the Cuba strikes in stride. What would it take for a market shock to tip the U.S. into recession? - MarketWatch",
-    "Gold Edges Higher as Traders Look Beyond US Airstrikes on Cuba - Bloomberg.com",
-    "Oil prices dip despite Gulf tanker attacks - Reuters"
+    "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
+    "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show - CNBC",
+    "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here\u2019s how stocks have typically performed. - MarketWatch"
   ],
   "vetoes": [],
-  "summary": "Stocks are slipping modestly on AI worries and rising yields ahead of the Fed minutes, while the Cuba strikes and Gulf tanker attacks have so far been absorbed calmly. No headline shows new, material, fund-specific or sector-wide news that warrants vetoing any holding in this cash-heavy portfolio.",
+  "summary": "The main news is hawkish Fed minutes and high Treasury yields, which matter for VNQ, XLRE, XBI and XLU but follow an already-announced December hike and do not justify a veto. Oil headlines conflict (inventory-driven drop versus renewed Hormuz trouble), and nothing shows a concrete new fund- or sector-specific event for any holding.",
   "dropped": [],
-  "date": "2026-12-29",
-  "generated_utc": "2026-12-29T20:44:55Z",
-  "n_headlines": 178,
+  "date": "2026-12-30",
+  "generated_utc": "2026-12-30T20:12:20Z",
+  "n_headlines": 183,
   "model": "claude-sonnet-5"
 }
