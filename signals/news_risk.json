@@ -1,23 +1,23 @@
 {
   "market_risk": 1,
-  "market_reason": "Hawkish Fed minutes signalling possible larger hikes, a 10-year yield above 5%, and ongoing Cuba and Hormuz tensions make conditions elevated, but no acute market-wide shock is evident in these headlines.",
+  "market_reason": "Oil is up about 6-7% and Treasury yields have risen on reports that Trump is weighing renewed strikes on Iran, alongside new copper tariffs and Canadian auto and steel tariffs due Jan. 1, but no new attack or systemic financial failure has been reported.",
   "market_evidence": [
-    12,
-    13,
-    25,
-    38,
-    91
+    4,
+    32,
+    22,
+    52,
+    54
   ],
   "market_headlines": [
-    "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern - Reuters",
-    "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show - CNBC",
-    "The 10-year Treasury yield is on track to finish the year above 5% for the first time since 2001. Here\u2019s how stocks have typically performed. - MarketWatch"
+    "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
+    "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
+    "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report - CNBC"
   ],
   "vetoes": [],
-  "summary": "The main news is hawkish Fed minutes and high Treasury yields, which matter for VNQ, XLRE, XBI and XLU but follow an already-announced December hike and do not justify a veto. Oil headlines conflict (inventory-driven drop versus renewed Hormuz trouble), and nothing shows a concrete new fund- or sector-specific event for any holding.",
+  "summary": "The main risk is an oil and rate shock if strikes on Iran resume, though the portfolio is already mostly in T-bills and dollar exposure. No headline shows fresh, material, fund-specific damage that justifies vetoing any holding.",
   "dropped": [],
-  "date": "2026-12-30",
-  "generated_utc": "2026-12-30T20:12:20Z",
-  "n_headlines": 183,
+  "date": "2026-12-31",
+  "generated_utc": "2026-12-31T20:30:10Z",
+  "n_headlines": 175,
   "model": "claude-sonnet-5"
 }

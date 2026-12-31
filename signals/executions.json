@@ -1263,5 +1263,82 @@
     "qty": 0.600619,
     "side": "buy",
     "symbol": "BIL"
+  },
+  {
+    "cost_bps": 5.0,
+    "date": "2026-12-31",
+    "decision_price": 91.41,
+    "fill_price": 91.3643,
+    "mode": "sim",
+    "notional": 57.47,
+    "qty": 0.629048,
+    "side": "sell",
+    "symbol": "BIL"
+  },
+  {
+    "cost_bps": 5.0,
+    "date": "2026-12-31",
+    "decision_price": 42.5801,
+    "fill_price": 42.5588,
+    "mode": "sim",
+    "notional": 11.82,
+    "qty": 0.277645,
+    "side": "sell",
+    "symbol": "XLU"
+  },
+  {
+    "cost_bps": 5.01,
+    "date": "2026-12-31",
+    "decision_price": 30.11,
+    "fill_price": 30.1251,
+    "mode": "sim",
+    "notional": 24.72,
+    "qty": 0.820579,
+    "side": "buy",
+    "symbol": "UUP"
+  },
+  {
+    "cost_bps": 5.0,
+    "date": "2026-12-31",
+    "decision_price": 62.635,
+    "fill_price": 62.6663,
+    "mode": "sim",
+    "notional": 13.51,
+    "qty": 0.215586,
+    "side": "buy",
+    "symbol": "XLE"
+  },
+  {
+    "cost_bps": 4.99,
+    "date": "2026-12-31",
+    "decision_price": 43.695,
+    "fill_price": 43.7168,
+    "mode": "sim",
+    "notional": 11.01,
+    "qty": 0.251848,
+    "side": "buy",
+    "symbol": "XLRE"
+  },
+  {
+    "cost_bps": 5.0,
+    "date": "2026-12-31",
+    "decision_price": 94.815,
+    "fill_price": 94.8624,
+    "mode": "sim",
+    "notional": 9.5,
+    "qty": 0.100145,
+    "side": "buy",
+    "symbol": "VNQ"
+  },
+  {
+    "cost_bps": 5.0,
+    "date": "2026-12-31",
+    "decision_price": 116.91,
+    "fill_price": 116.9685,
+    "mode": "sim",
+    "notional": 8.0,
+    "qty": 0.068395,
+    "side": "buy",
+    "symbol": "XLY"
   }
 ]
