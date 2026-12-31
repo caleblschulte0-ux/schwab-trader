@@ -1,7 +1,7 @@
 {
   "account": {
     "cash": 1.01,
-    "equity": 906.03
+    "equity": 907.88
   },
   "equity": {
     "cagr": -0.30496290271742643,
@@ -276,58 +276,58 @@
   "mode": "sim",
   "positions": [
     {
-      "market_value": 634.19,
+      "market_value": 634.16,
       "qty": 6.942078,
       "symbol": "BIL",
-      "unrealized_plpc": -0.001803
+      "unrealized_plpc": -0.001858
     },
     {
-      "market_value": 83.16,
+      "market_value": 83.06,
       "qty": 2.776219,
       "symbol": "UUP",
-      "unrealized_plpc": 0.000763
+      "unrealized_plpc": -0.000406
     },
     {
-      "market_value": 34.88,
+      "market_value": 35.32,
       "qty": 0.362457,
       "symbol": "VNQ",
-      "unrealized_plpc": -0.011536
+      "unrealized_plpc": 0.000789
     },
     {
-      "market_value": 6.64,
+      "market_value": 6.7,
       "qty": 0.1061,
       "symbol": "XLE",
-      "unrealized_plpc": 0.007309
+      "unrealized_plpc": 0.016083
     },
     {
-      "market_value": 48.12,
+      "market_value": 48.67,
       "qty": 0.545385,
       "symbol": "XLP",
-      "unrealized_plpc": -0.019271
+      "unrealized_plpc": -0.008045
     },
     {
-      "market_value": 33.4,
+      "market_value": 33.78,
       "qty": 0.752932,
       "symbol": "XLRE",
-      "unrealized_plpc": -0.011651
+      "unrealized_plpc": -0.000175
     },
     {
-      "market_value": 11.94,
+      "market_value": 12.1,
       "qty": 0.277645,
       "symbol": "XLU",
-      "unrealized_plpc": -0.014373
+      "unrealized_plpc": -0.000614
     },
     {
-      "market_value": 44.85,
+      "market_value": 45.16,
       "qty": 0.248526,
       "symbol": "XLV",
-      "unrealized_plpc": 0.030416
+      "unrealized_plpc": 0.037496
     },
     {
-      "market_value": 7.85,
+      "market_value": 7.92,
       "qty": 0.066852,
       "symbol": "XLY",
-      "unrealized_plpc": -0.014231
+      "unrealized_plpc": -0.005455
     }
   ],
   "trades": {
@@ -339,5 +339,5 @@
     "total_pnl": -92.29,
     "win_rate": 0.22857142857142856
   },
-  "updated_utc": "2026-12-30T20:13:18Z"
+  "updated_utc": "2026-12-31T01:01:31Z"
 }
