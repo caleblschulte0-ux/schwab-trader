@@ -1,23 +1,22 @@
 {
   "market_risk": 1,
-  "market_reason": "Oil is up about 6-7% and Treasury yields have risen on reports that Trump is weighing renewed strikes on Iran, alongside new copper tariffs and Canadian auto and steel tariffs due Jan. 1, but no new attack or systemic financial failure has been reported.",
+  "market_reason": "The Iran conflict is keeping oil and Treasury yields elevated and there are reports of US strikes on Cuba, but nothing shows a new crisis-grade shock, and Asian markets reportedly rose despite the strikes.",
   "market_evidence": [
-    4,
-    32,
-    22,
-    52,
-    54
+    116,
+    120,
+    35,
+    92
   ],
   "market_headlines": [
-    "Stocks Fall as Oil, Treasury Yields Jump on Prospect of Attack on Iran - WSJ",
-    "Oil surges 7% as Trump weighs resuming Iran strikes - Reuters",
-    "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report - CNBC"
+    "Brent Crude Oil Price Jumps After Attack on Iran\u2019s South Pars Field - EnergyNow.com",
+    "Stocks Settle Lower as Crude Oil Surges on Iran War Fears - Nasdaq",
+    "US Weekly Treasury Wrap: Iran Strike Jitters Lift Yields to Six-Week High With Dollar At Multi-Year Peak - Stocktwits"
   ],
   "vetoes": [],
-  "summary": "The main risk is an oil and rate shock if strikes on Iran resume, though the portfolio is already mostly in T-bills and dollar exposure. No headline shows fresh, material, fund-specific damage that justifies vetoing any holding.",
+  "summary": "Iran-driven oil and yield pressure and a hawkish Fed are the main backdrop, while the Canada auto tariff increase to 35% has limited direct weight in XLY. US markets are closed today and none of this justifies a veto.",
   "dropped": [],
-  "date": "2026-12-31",
-  "generated_utc": "2026-12-31T20:30:10Z",
-  "n_headlines": 175,
+  "date": "2027-01-01",
+  "generated_utc": "2027-01-01T20:49:46Z",
+  "n_headlines": 185,
   "model": "claude-sonnet-5"
 }
