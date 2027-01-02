@@ -1,48 +1,60 @@
-# Weekly analyst review (data through 2026-12-24)
+# Weekly analyst review: 2 January 2027
+
+**Mode:** simulator (no real money) · **Preset:** `guarded_growth` · **Latest decision:** 31 December 2026
 
 ## Bottom line
-The sim account is at **$908.42 (-9.2%)** since 2026-09-22, and **70% in T-bills (BIL)**. Holdings match targets and there is no halt. The main concerns are **six trading days with no equity snapshot** and live results that are well behind the strategy's 2026 backtest figure.
+- The bot is **not halted**, and holdings match targets apart from one position too small to trade.
+- It is **down 9.5%** since starting on 22 September ($1,000 to $905.11 at the 31 December close).
+- It is positioned defensively, with about 64% in T-bills (`BIL`).
+- There are gaps in the equity history and some documentation mismatches to look into (see below).
 
 ## What it holds and why
-| Holding | Value | Why |
-|---|---:|---|
-| BIL (T-bills) | $636.04 (70%) | 50% from the empty core, 20% from unfilled rotation slots |
-| UUP (dollar) | $69.28 | Rotation |
-| XLP (staples) | $57.69 | Rotation |
-| XLV (health care) | $53.79 | Rotation |
-| XBI (biotech) | $29.73 | Rotation |
-| VNQ, XLRE (real estate) | $47.07 | Rotation |
-| XLY, XLE | $14.55 | Rotation, small weights |
-| Cash | $0.27 | |
 
-- **Core (50%):** there is no core pick (`core: null`). Under `guarded_growth` the candidates are SPY and QQQ (held through the 2x funds SSO/QLD). By the rules, an empty core means the stronger of the two did not qualify, normally because it is below its 150-day average. I did not check prices to confirm this.
-- **Rotation (50%):** ETFs need a positive 3/6/12-month score and a price above the 150-day average. The five tranches hold only 3 to 7 names each, not 8, so the sleeve is 30% invested. Breadth is low (34.5%).
-- **Risk overlays:** credit stress is **off** (last week's review had it on), `risk_off` is false, and today's news check (12-25) found market risk 0 with no vetoes.
-- **12-24 activity:** USO shows as a trend-break exit in two tranches and is not held.
+Equity $905.30, cash $3.56 (snapshot of 1 January).
 
-## Live results vs backtest
-| | Live (about 3 months) | Backtest (2008 to 12-18-2026) |
-|---|---|---|
-| Return | -9.16% | 2026: +12.6%; long-run +12.4% a year |
+| ETF | Value | Share | Unrealized |
+|---|---:|---:|---:|
+| BIL (T-bills) | $577.07 | 63.7% | -0.12% |
+| UUP (US dollar) | $108.34 | 12.0% | +0.48% |
+| XLP (consumer staples) | $47.93 | 5.3% | -2.32% |
+| XLV (health care) | $44.65 | 4.9% | +2.58% |
+| XLRE (real estate) | $43.91 | 4.9% | -1.99% |
+| VNQ (real estate) | $43.86 | 4.8% | -2.08% |
+| XLE (energy) | $20.18 | 2.2% | +0.41% |
+| XLY (consumer discretionary) | $15.80 | 1.7% | -1.00% |
+
+- **Core half: all in T-bills.** The targets show no core holding. Under the rules, the core is held only while the chosen index passes its trend filter (above its 150-day average). I did not check prices myself.
+- **Rotation half: 36% of the account invested, the rest in T-bills.** It holds ETFs with positive 3/6/12-month momentum that are above their 150-day average, weighted toward the less volatile ones. The five tranches rebalance on different days, so names held by only some tranches get smaller weights.
+- **Market backdrop:** breadth is 0.28, which points to few ETFs qualifying. The credit-stress and risk-off flags are both off.
+- **Latest changes:** the 31 December rebalance added names including USO, XLE and XLY to one tranche. `XLU` was sold on a trend break, two days after it was bought (-2.4%).
+
+**Holdings against targets**
+- `USO` is targeted at 0.5% (about $4.64) but not held. This is below the $5 minimum trade size, so it is expected.
+- Every other position is within about $1 of its target.
+
+## Live (simulated) results against the backtest
+
+| | Simulator, 22 Sep to 31 Dec | Backtest, 2008 to 24 Dec 2026 |
+|---|---:|---:|
+| Total return | -9.5% | $1,000 to $9,098 |
+| Annualized return | -30.5% | +12.4% |
+| Sharpe ratio | -2.79 | 0.78 |
 | Max drawdown | -14.0% | -22.0% |
-| Losing months | 4 of 4 (September is a partial month) | 41% |
+| Trade cost per side | 5.0 bps | 5 bps assumed |
 
-- Monthly returns: Sep -0.50%, Oct -4.12%, Nov -4.08%, Dec -0.73%.
-- The live drawdown and loss are within what the backtest has seen (worst 12 months: -18.6%). The 2026 figures cover different periods, so they are not a like-for-like comparison. A backtest of 9/22 to 12/24 alone would be needed to tell whether live is tracking the model.
-- **Leveraged funds drove most of the loss.** QLD and SSO trades account for about $61 of the $92 realised loss.
-- Closed trades: 60, win rate 23%, profit factor 0.07. Many are tiny partial lots, so the count overstates the number of separate decisions.
-- Fill cost averaged 5.0 bps, the same as the backtest assumes. This is the simulator, so it says nothing about real broker fills.
-- The annualised Sharpe (-2.77) and CAGR (-31%) come from too short a window to mean much.
+- **The drawdown is within backtest history**, as the worst there was -22% and the worst 12-month stretch -18.6%. Three months is too short for the annualized figures to mean much.
+- **The gap is still worth watching.** The backtest shows +12.7% for 2026 as a whole, but does not break out these three months, so this is not a like-for-like comparison. Running the backtest over 22 September to 31 December would show whether the strategy itself lost this much or the live run behaved differently.
+- **Largest known losses:** two `SSO` (2x S&P 500) sales cost $12.37 and $10.47, about a quarter of the total decline. `DBC` cost another $3.64.
+- **Trade statistics are weak:** 73 closed lots, 22% win rate, average win $0.45 against average loss $1.75. These are FIFO lots, so one exit can count several times. The table lists only 40 of the 73.
 
-## Anomalies and checks
-1. **Missing snapshots:** there are none for **12-01, 12-02, 12-10, 12-11, 12-14 and 12-15**. Last week's review flagged only the 12-10 to 12-15 gap. Check the trader workflow logs. If the bot did not run, no trend-break exits or rebalancing happened on those days.
-2. **Latest run:** 12-25 was a correct no-op (market closed). The last trading decision was 12-24, and the next session is 12-28.
-3. **Halt:** none. `state.json` has no `halted` key. Equity is 11.7% below the $1,029.15 high-water mark. The configured limit is 40% (about $617), assuming no `MAX_DRAWDOWN_HALT` repository variable overrides it.
-4. **Targets vs holdings:** all positions match. The largest gap is XLE ($6.59 held against about $6.95 target), below the $5 minimum trade. USO and XLY, mismatched last week, are resolved (USO is no longer a target and XLY is held).
-5. **Possible wash sales:** the track record counts 26. The latest includes XLE, sold at a loss 12-17 and rebought 12-24. This matters only in a taxable account.
-6. **Stale figures in STRATEGY.md:** it shows `guarded_growth` at 13.2% a year and $10,100. The current backtest shows 12.4% and $9,090. Its "30%" kill switch in the guardrails section is the base setting, not the live preset's 40%.
+## Anomalies and things to check
 
-## Suggested actions
-- Find out why the six days are missing.
-- Run the backtest over the live window to compare like with like.
-- Hold off on real money until both are answered.
+1. **Gaps in the equity curve.** There are no points for 1–2, 10–11 or 14–15 December, all normal trading days. This suggests runs were missed or failed. The workflow run history should show which.
+2. **1 January run reported "stale data".** It got live prices for 0 of 37 symbols and did not trade. The market was closed for New Year's Day, so not trading was right. The log shows "10 min to close", so the simulator's clock appears not to know about holidays.
+3. **Backtest figures disagree.** `STRATEGY.md` gives `guarded_growth` +13.2% a year and $10,100. The current `reports/backtest.md` gives +12.4% and $9,098. The strategy document looks out of date.
+4. **Kill switch documentation is inconsistent.** The guardrails section of `STRATEGY.md` says 30%, while its preset table says 40%. The code in `config.py` applies **40%** for this preset unless an environment variable overrides it. That means a halt below about $617, based on the $1,029.15 high-water mark. The account is currently 12.0% below that mark.
+5. **Track record source label.** `reports/track_record.md` says "Alpaca account history", but the run is in simulator mode without Alpaca keys.
+6. **Wash sales.** 35 loss sales are flagged. This has no tax effect in the simulator, but would matter in a taxable live account.
+
+## News layer
+The 1 January reading was risk level 1 ("elevated"), which is logged only, with no vetoes. It cited the Iran conflict, oil and Treasury yields, and reports of US strikes on Cuba. I have not verified those headlines. The track record shows no overrides yet, so there is nothing to score.
